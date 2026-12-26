@@ -924,9 +924,9 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "quality_breakdown": null,
-      "last_reviewed_at": "2026-11-05",
+      "last_reviewed_at": "2026-12-26",
       "last_seen_at": "2026-11-05",
-      "next_review_at": "2026-11-06",
+      "next_review_at": "2026-12-27",
       "evidence_urls": [
         "https://fireworks.ai/pricing",
         "https://fireworks.ai/blog/billing-migration-to-prepaid",
@@ -936,7 +936,7 @@
         "https://app.fireworks.ai/signup",
         "https://fireworks.ai/models"
       ],
-      "review_result": "官方账单 FAQ 仍确认 $1 starter credit，用尽后需要补充余额；新号自动到账、地区和有效期未实测。",
+      "review_result": "现行账单 FAQ 仍列 $1 starter credit，耗尽后无付款方式则暂停；注册入口可访问。未确认当前新户自动发放、地区及有效期，保留待核实。",
       "review_history": [
         {
           "date": "2026-10-20",
@@ -1082,10 +1082,19 @@
             "https://fireworks.ai/blog/fireworks-prepaid-billing",
             "https://app.fireworks.ai/signup"
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "result": "现行账单 FAQ 仍列 $1 starter credit，耗尽后无付款方式则暂停；注册入口可访问。未确认当前新户自动发放、地区及有效期，保留待核实。",
+          "source_url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "secondary_sources": [
+            "https://app.fireworks.ai/signup",
+            "https://fireworks.ai/pricing"
+          ]
         }
       ],
       "review_started_at": "2026-10-20",
-      "review_attempts": 11
+      "review_attempts": 12
     },
     {
       "id": "vultr-250-serverless-2026",
@@ -1110,7 +1119,7 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "review_started_at": "2026-10-08",
-      "last_reviewed_at": "2026-11-05",
+      "last_reviewed_at": "2026-12-26",
       "review_history": [
         {
           "date": "2026-10-08",
@@ -1286,12 +1295,20 @@
             "https://www.vultr.com/promo/try250/",
             "https://docs.vultr.com/platform/create-an-account"
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "result": "官方 Serverless Inference 视频仍指向新客 $250；专项入口本轮返回 403，未确认专项地区、有效期、付款验证或推理账单抵扣，保留待核实。",
+          "source_url": "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
+          "secondary_sources": [
+            "https://www.vultr.com/promo/try250/"
+          ]
         }
       ],
-      "next_review_at": "2026-11-06",
-      "review_attempts": 15,
+      "next_review_at": "2026-12-27",
+      "review_attempts": 16,
       "review_policy": "按北京时间每日复核一次。持续3个不同自然日均无法找到当期有效证据时转入 unverifiable 核查归档，不冒充 expired；如发现资格不符则 excluded；有新证据可以恢复 pending 或 active。",
-      "review_result": "官方 Serverless Inference 产品文档仍存在；未找到 $250 新客券可抵扣该模型 API 的直接条款或实际到账证明。",
+      "review_result": "官方 Serverless Inference 视频仍指向新客 $250；专项入口本轮返回 403，未确认专项地区、有效期、付款验证或推理账单抵扣，保留待核实。",
       "evidence_urls": [
         "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
         "https://docs.vultr.com/platform/create-an-account",
