@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-25T16:25:12+08:00",
+  "updated_at": "2026-12-27T09:19:17+08:00",
   "eggs": [
+    {
+      "id": "sybil-hub-free-inference-2026",
+      "name": "Sybil Hub 限时免费模型 API",
+      "type": "官方推理平台",
+      "description": "Sybil Hub 的 OpenAI 兼容 API 限时免费，能调用 GLM 5.3 Flash 等模型。免费请求内容可能被存储。",
+      "status": "active",
+      "grade": "premium",
+      "quality_score": 67,
+      "quality_breakdown": {
+        "free_api_value": 23,
+        "model_usefulness": 21,
+        "claim_convenience": 17,
+        "validity_and_limits": 6
+      },
+      "grade_reason": "有实用的模型 API，免费期短且限速，未公布统一可用的 Token 总额。",
+      "credits": "北京时间 2027 年 1 月 2 日 01:00 前 API 推理不扣额度；免费账号有速率和并发限制。活动结束后不设免费档。",
+      "models": [
+        "GLM 5.3 Flash (`zai-org/GLM-5.3-Flash`)",
+        "Qwen2.5-72B-Instruct (`Qwen/Qwen2.5-72B-Instruct`)"
+      ],
+      "requirements": "邮箱或 Google 注册个人 Hub 账号，完成验证后按官方指引创建 API Key；未确认各地区或所有新账号均可立即开通。",
+      "payment_required": "官方免费期指引只要求账号及 API Key，未列绑卡或充值步骤。",
+      "url": "https://docs.sybil.com/guides/billing",
+      "official_source_url": "https://sybil.com/pricing",
+      "claim_url": "https://sybil.com/sign-up",
+      "evidence_urls": [
+        "https://sybil.com/pricing",
+        "https://docs.sybil.com/guides/billing",
+        "https://docs.sybil.com/guides/getting-started",
+        "https://sybil.com/models/zai-org/GLM-5.3-Flash",
+        "https://sybil.com/models/Qwen/Qwen2.5-72B-Instruct"
+      ],
+      "discovered_at": "2026-12-27",
+      "verified_at": "2026-12-27",
+      "last_reviewed_at": "2026-12-27",
+      "next_review_at": "2027-01-02",
+      "verification_note": "公开注册页、计费规则和两张模型卡可读，未注册或实调。官方截止为 2027 年 1 月 1 日 09:00（太平洋时间）。"
+    },
     {
       "id": "together-historical",
       "name": "Together AI",
@@ -924,9 +962,9 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "quality_breakdown": null,
-      "last_reviewed_at": "2026-12-26",
+      "last_reviewed_at": "2026-12-27",
       "last_seen_at": "2026-11-05",
-      "next_review_at": "2026-12-27",
+      "next_review_at": "2026-12-28",
       "evidence_urls": [
         "https://fireworks.ai/pricing",
         "https://fireworks.ai/blog/billing-migration-to-prepaid",
@@ -936,7 +974,7 @@
         "https://app.fireworks.ai/signup",
         "https://fireworks.ai/models"
       ],
-      "review_result": "现行账单 FAQ 仍列 $1 starter credit，耗尽后无付款方式则暂停；注册入口可访问。未确认当前新户自动发放、地区及有效期，保留待核实。",
+      "review_result": "账单 FAQ 仍列 $1 starter credit、公开注册页可用，预付迁移说明确认按需 API 从余额扣款。未确认当前新客自动发放、地区和有效期，继续待核实。",
       "review_history": [
         {
           "date": "2026-10-20",
@@ -1091,10 +1129,19 @@
             "https://app.fireworks.ai/signup",
             "https://fireworks.ai/pricing"
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "result": "账单 FAQ 仍列 $1 starter credit、公开注册页可用，预付迁移说明确认按需 API 从余额扣款。未确认当前新客自动发放、地区和有效期，继续待核实。",
+          "source_url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "secondary_sources": [
+            "https://app.fireworks.ai/signup",
+            "https://fireworks.ai/blog/billing-migration-to-prepaid"
+          ]
         }
       ],
       "review_started_at": "2026-10-20",
-      "review_attempts": 12
+      "review_attempts": 13
     },
     {
       "id": "vultr-250-serverless-2026",
@@ -1119,7 +1166,7 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "review_started_at": "2026-10-08",
-      "last_reviewed_at": "2026-12-26",
+      "last_reviewed_at": "2026-12-27",
       "review_history": [
         {
           "date": "2026-10-08",
@@ -1303,12 +1350,20 @@
           "secondary_sources": [
             "https://www.vultr.com/promo/try250/"
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "result": "官方推理教程仍将 $250 新客活动列为体验入口；专项页面本轮仍为 403，不能核实地区、付款验证、期限和实际抵扣，继续待核实。",
+          "source_url": "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
+          "secondary_sources": [
+            "https://www.vultr.com/promo/try250/"
+          ]
         }
       ],
-      "next_review_at": "2026-12-27",
-      "review_attempts": 16,
+      "next_review_at": "2026-12-28",
+      "review_attempts": 17,
       "review_policy": "按北京时间每日复核一次。持续3个不同自然日均无法找到当期有效证据时转入 unverifiable 核查归档，不冒充 expired；如发现资格不符则 excluded；有新证据可以恢复 pending 或 active。",
-      "review_result": "官方 Serverless Inference 视频仍指向新客 $250；专项入口本轮返回 403，未确认专项地区、有效期、付款验证或推理账单抵扣，保留待核实。",
+      "review_result": "官方推理教程仍将 $250 新客活动列为体验入口；专项页面本轮仍为 403，不能核实地区、付款验证、期限和实际抵扣，继续待核实。",
       "evidence_urls": [
         "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
         "https://docs.vultr.com/platform/create-an-account",
