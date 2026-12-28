@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-27T09:19:17+08:00",
+  "updated_at": "2026-12-28T09:19:44+08:00",
   "eggs": [
+    {
+      "id": "munito-ai-free-inference-2026",
+      "name": "Munito AI 免费模型 API",
+      "type": "官方推理平台",
+      "description": "DeepSeek V4.1 Flash 每组织每天 100 万 Tokens，手机号验证后可用。免费流量只用闲置算力。",
+      "status": "active",
+      "grade": "premium",
+      "quality_score": 73,
+      "quality_breakdown": {
+        "free_api_value": 25,
+        "model_usefulness": 23,
+        "claim_convenience": 15,
+        "validity_and_limits": 10
+      },
+      "grade_reason": "每日有实用的 DeepSeek 推理额度；低优先级容量和手机号验证限制可用性。",
+      "credits": "DeepSeek V4.1 Flash 1214 每组织每日 100 万 Tokens，输入、缓存读取、输出都计入；北京时间 08:00 重置。该型号免费基准约 2.5 次请求/分钟、每分钟 2000 输出 Tokens。满额后停用该模型至重置；没有公布免费档结束日期。",
+      "models": [
+        "deepseek-ai/deepseek-v4.1-flash-1214"
+      ],
+      "requirements": "年满 18 岁、注册账户并验证受支持的手机号，通过自动资格检查后创建带 Inference 权限的 API Key。中国大陆手机号未实测。",
+      "payment_required": "免费档规则只要求手机号验证和资格检查，不要求购入预付额度；付费档另行购买。",
+      "discovered_at": "2026-12-28",
+      "verified_at": "2026-12-28",
+      "last_seen_at": "2026-12-28",
+      "next_review_at": "2026-12-29",
+      "url": "https://docs.munito.ai/rate-limits",
+      "official_source_url": "https://docs.munito.ai/rate-limits",
+      "claim_url": "https://console.munito.ai/",
+      "source_type": "官方免费档限额、定价、条款及停用公告",
+      "evidence_urls": [
+        "https://docs.munito.ai/rate-limits",
+        "https://docs.munito.ai/pricing",
+        "https://docs.munito.ai/quickstart",
+        "https://docs.munito.ai/deprecations",
+        "https://legal.munito.ai/terms"
+      ],
+      "verification_note": "核对官方限额、免费档定价、开户条款及 DeepSeek 型号页，控制台可打开登录页；未注册、未发请求。官方已宣布 GLM-5.3-Flash ID 自 12 月 29 日改为 DeepSeek V4.1 Flash 1214 别名，不作为独立模型或额度计入。",
+      "review_history": [
+        {
+          "date": "2026-12-28",
+          "result": "官方确认验证手机号后可用免费档，DeepSeek V4.1 Flash 1214 每组织每日 100 万 Tokens，免费容量不保证。",
+          "source_url": "https://docs.munito.ai/rate-limits",
+          "secondary_sources": [
+            "https://docs.munito.ai/pricing",
+            "https://docs.munito.ai/deprecations",
+            "https://legal.munito.ai/terms"
+          ]
+        }
+      ],
+      "last_reviewed_at": "2026-12-28",
+      "review_result": "官方确认验证手机号后可用免费档，DeepSeek V4.1 Flash 1214 每组织每日 100 万 Tokens，免费容量不保证。"
+    },
     {
       "id": "sybil-hub-free-inference-2026",
       "name": "Sybil Hub 限时免费模型 API",
@@ -518,8 +570,8 @@
     {
       "id": "inception-mercury-trial-2026",
       "name": "Inception Mercury 免费 Tokens",
-      "description": "新账户免费 API Tokens（Quick Start 标 100M，Models 页另标新 API Key 10M）；可用 Mercury 3，1M 上下文，OpenAI 兼容，官方 Quick Start 称无需支付信息。",
-      "credits": "官方 Quick Start / Free 方案：每新账户 100M 免费 tokens；Models 页另写新 API Key 10M，实际分配单位与总量需以账户显示为准。",
+      "description": "Mercury API 和控制台仅服务到官方标注的 12 月 28 日；之后无法调用或访问历史数据。已有用户请先导出用量和账单记录。",
+      "credits": "官方 Quick Start 仍列新账户 1 亿 Tokens（另有旧模型页每个新 Key 1000 万的口径）；服务只开放至官方标注的 2026 年 12 月 28 日，公告未注明时区或具体时刻。",
       "models": [
         "mercury-3（1M 上下文；推理、工具调用与结构化输出）"
       ],
@@ -542,11 +594,12 @@
         "https://www.inceptionlabs.ai/blog/introducing-mercury-2-5",
         "https://www.inceptionlabs.ai/blog/categories/product",
         "https://docs.inceptionlabs.ai/get-started",
-        "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
+        "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+        "https://docs.inceptionlabs.ai/support/wind-down"
       ],
-      "last_reviewed_at": "2026-11-05",
+      "last_reviewed_at": "2026-12-28",
       "last_seen_at": "2026-11-05",
-      "review_result": "11月5日官方 Quick Start 仍确认新账户 100M 免费 Tokens、无需支付信息，可调用 Mercury 3；Models 页面另写新 API Key 10M，保留额度分配口径差异。",
+      "review_result": "官方公告确认 Mercury API 与控制台服务至 12 月 28 日，之后停止调用及历史数据访问；公告未给具体停服时刻和时区。未提前标为已结束。",
       "review_history": [
         {
           "date": "2026-10-22",
@@ -564,8 +617,17 @@
             "https://www.inceptionlabs.ai/models",
             "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "result": "官方公告确认 Mercury API 与控制台服务至 12 月 28 日，之后停止调用及历史数据访问；公告未给具体停服时刻和时区。未提前标为已结束。",
+          "source_url": "https://docs.inceptionlabs.ai/support/wind-down",
+          "secondary_sources": [
+            "https://docs.inceptionlabs.ai/get-started"
+          ]
         }
-      ]
+      ],
+      "next_review_at": "2026-12-29"
     },
     {
       "id": "scaleway-1m-2026",
@@ -942,14 +1004,14 @@
     {
       "id": "fireworks-ai-free-credit-2026",
       "name": "Fireworks AI 注册试用",
-      "description": "现行账单 FAQ 仍说明 $1 starter credit，耗尽后再购买预付额度；迁移后新注册账户的发放资格与到账尚未实测。",
+      "description": "账单 FAQ 仍提到 $1 初始赠额，当前新账号能否自动领取未核实。",
       "credits": "现行官方账单 FAQ 提及 $1 starter credit；迁移后新注册的发放资格、有效期、地区及实际到账待核实。",
       "models": [
         "平台当前按需推理模型（以模型目录为准）"
       ],
       "requirements": "个人可通过公开入口注册 Fireworks AI；现行 FAQ 同时说明预付制与 $1 starter credit，迁移后新注册的赠额资格、有效期及地区条件尚未实测。",
       "payment_required": "现行账单 FAQ 说明 $1 starter credit 耗尽后才需添加支付方式并购买预付 credits；迁移后新账户的实际发放及免付费调用尚未实测。",
-      "status": "pending",
+      "status": "unverifiable",
       "grade": null,
       "grade_reason": null,
       "quality_score": null,
@@ -962,9 +1024,9 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "quality_breakdown": null,
-      "last_reviewed_at": "2026-12-27",
+      "last_reviewed_at": "2026-12-28",
       "last_seen_at": "2026-11-05",
-      "next_review_at": "2026-12-28",
+      "next_review_at": null,
       "evidence_urls": [
         "https://fireworks.ai/pricing",
         "https://fireworks.ai/blog/billing-migration-to-prepaid",
@@ -974,7 +1036,7 @@
         "https://app.fireworks.ai/signup",
         "https://fireworks.ai/models"
       ],
-      "review_result": "账单 FAQ 仍列 $1 starter credit、公开注册页可用，预付迁移说明确认按需 API 从余额扣款。未确认当前新客自动发放、地区和有效期，继续待核实。",
+      "review_result": "现行账单 FAQ 仍说明 $1 初始赠额用尽后的规则，注册页可打开；现行定价及注册页未证实当前新客自动发放，早期官方文章不足以确认迁移后的发放条件。连续三日未取得当期领取证据，转核查归档。",
       "review_history": [
         {
           "date": "2026-10-20",
@@ -1138,22 +1200,31 @@
             "https://app.fireworks.ai/signup",
             "https://fireworks.ai/blog/billing-migration-to-prepaid"
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "result": "现行账单 FAQ 仍说明 $1 初始赠额用尽后的规则，注册页可打开；现行定价及注册页未证实当前新客自动发放，早期官方文章不足以确认迁移后的发放条件。连续三日未取得当期领取证据，转核查归档。",
+          "source_url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "secondary_sources": [
+            "https://fireworks.ai/pricing",
+            "https://app.fireworks.ai/signup"
+          ]
         }
       ],
       "review_started_at": "2026-10-20",
-      "review_attempts": 13
+      "review_attempts": 14
     },
     {
       "id": "vultr-250-serverless-2026",
       "name": "Vultr 新用户最高 $250",
-      "description": "Vultr 官方 Serverless Inference 教程把新账号 $250 赠额作为体验入口；领取页无法完整核验，实际到账及模型 API 账单抵扣仍待确认。",
+      "description": "官方推理教程推荐过新客 $250；专项领取页无法核验，转入核查归档。",
       "credits": "最高 $250 新客免费 credits；官方 Serverless Inference 视频页仍推荐该入口，实际到账、模型 API 抵扣、专项有效期与地区资格尚待核实。",
       "models": [
         "Kimi-K2.5（官方 Serverless Inference 接入示例；账户可用性待确认）"
       ],
       "requirements": "Vultr 全新个人账户、邮箱验证并绑定支付方式；信用卡可选择 $0 预充值验证（可能有临时预授权），其他支付方式通常需小额充值；领取地区资格和 $250 专项条件待核实。",
       "payment_required": "需绑定支付方式；信用卡可选择 $0 验证，其他方式需小额预付。",
-      "status": "pending",
+      "status": "unverifiable",
       "grade": null,
       "grade_reason": null,
       "quality_score": 0,
@@ -1166,7 +1237,7 @@
       "type": "官方平台",
       "source_type": "官方活动/免费方案具体政策",
       "review_started_at": "2026-10-08",
-      "last_reviewed_at": "2026-12-27",
+      "last_reviewed_at": "2026-12-28",
       "review_history": [
         {
           "date": "2026-10-08",
@@ -1358,12 +1429,22 @@
           "secondary_sources": [
             "https://www.vultr.com/promo/try250/"
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "result": "官方推理教程仍推荐新客 $250，try250 实际访问返回 403，无法核对专项领取资格、期限与账单适用细则。连续三日未取得足够领取证据，转核查归档，不判活动结束。",
+          "source_url": "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
+          "secondary_sources": [
+            "https://www.vultr.com/promo/try250/",
+            "https://discover.vultr.com/",
+            "https://docs.vultr.com/platform/create-an-account"
+          ]
         }
       ],
-      "next_review_at": "2026-12-28",
-      "review_attempts": 17,
+      "next_review_at": null,
+      "review_attempts": 18,
       "review_policy": "按北京时间每日复核一次。持续3个不同自然日均无法找到当期有效证据时转入 unverifiable 核查归档，不冒充 expired；如发现资格不符则 excluded；有新证据可以恢复 pending 或 active。",
-      "review_result": "官方推理教程仍将 $250 新客活动列为体验入口；专项页面本轮仍为 403，不能核实地区、付款验证、期限和实际抵扣，继续待核实。",
+      "review_result": "官方推理教程仍推荐新客 $250，try250 实际访问返回 403，无法核对专项领取资格、期限与账单适用细则。连续三日未取得足够领取证据，转核查归档，不判活动结束。",
       "evidence_urls": [
         "https://docs.vultr.com/product-overviews/serverless-inference?section=video",
         "https://docs.vultr.com/platform/create-an-account",
