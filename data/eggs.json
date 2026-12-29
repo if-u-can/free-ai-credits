@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-28T09:19:44+08:00",
+  "updated_at": "2026-12-29T09:19:38+08:00",
   "eggs": [
+    {
+      "id": "tencent-edgeone-makers-models-free-2026",
+      "name": "腾讯 EdgeOne Makers 内置模型 API · 50 万 Tokens",
+      "type": "正规云厂商内置模型 API",
+      "description": "新账号有 50 万免费 Tokens，用 Makers API Key 就能试 DeepSeek、混元和 MiniMax 等内置模型，不用另绑模型厂商的 Key。",
+      "status": "active",
+      "grade": "premium",
+      "quality_score": 68,
+      "quality_breakdown": {
+        "free_api_value": 15,
+        "model_usefulness": 22,
+        "claim_convenience": 23,
+        "validity_and_limits": 8
+      },
+      "grade_reason": "可试多个主流模型的真实 API，个人免绑卡；公开确认的起始量较有限，适合调试。",
+      "credits": "官方产品页列新账号限时赠 50 万 Tokens，同账号项目共享。早期资料另写每月 50 万；当前未确认定期续发、赠额有效期或活动结束日，不按月计算。",
+      "models": [
+        "@makers/deepseek-flash",
+        "@makers/deepseek-v4-pro",
+        "@makers/hy4",
+        "@makers/minimax-m3",
+        "@makers/kimi-k2.6"
+      ],
+      "requirements": "注册或登录 EdgeOne，在 Makers 控制台 Models 创建 API Key；适用于官方内置 @makers/ 模型。官方定位为开发验证，不作生产保障。地区资格和新账号到账未实测。",
+      "payment_required": "官方明确试用无需信用卡或付款方式；自带厂商 Key 的调用不使用本条赠额，按原厂计费。",
+      "discovered_at": "2026-12-29",
+      "verified_at": "2026-12-29",
+      "last_seen_at": "2026-12-29",
+      "last_reviewed_at": "2026-12-29",
+      "url": "https://pages.edgeone.ai/use-cases/free-llm-api",
+      "official_source_url": "https://pages.edgeone.ai/use-cases/free-llm-api",
+      "claim_url": "https://console.tencentcloud.com/edgeone/makers?tab=models",
+      "source_type": "腾讯 EdgeOne 官方活动页、内置模型清单和接入说明",
+      "evidence_urls": [
+        "https://pages.edgeone.ai/use-cases/free-llm-api",
+        "https://pages.edgeone.ai/zh/document/models-vendors-overview",
+        "https://pages.edgeone.ai/zh/document/makers-models-integration",
+        "https://edgeone.ai/zh/document/211893332490612736"
+      ],
+      "verification_note": "核对官方新客试用说明、当前内置模型 ID 与接入文档，控制台链接可到达登录流程；未登录、未实领或实调用。历史配额文档与当前新客文案口径不同，仅记 50 万起始额度。",
+      "review_result": "官方可核对新账号赠额、具体内置模型、个人入口和免绑卡；未确认按月续发。",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "核对产品页、模型清单和控制台入口；记录 50 万起始额度，不将早期月额度口径当作当前承诺。",
+          "source_url": "https://pages.edgeone.ai/use-cases/free-llm-api",
+          "secondary_sources": [
+            "https://pages.edgeone.ai/zh/document/models-vendors-overview",
+            "https://pages.edgeone.ai/zh/document/makers-models-integration",
+            "https://edgeone.ai/zh/document/211893332490612736"
+          ]
+        }
+      ]
+    },
     {
       "id": "munito-ai-free-inference-2026",
       "name": "Munito AI 免费模型 API",
@@ -4560,7 +4614,7 @@
       "id": "qiniu-conatus-100m-daily-free-2026",
       "name": "七牛云 Conatus 每日 1 亿免费 API Tokens",
       "type": "正规云厂商官方限时免费融合模型 API",
-      "description": "1024 程序员节起，七牛云实名认证个人每天可免费调用 Conatus 融合模型 1 亿 Tokens，支持代码辅助、工具调用和深度思考，11 月 30 日结束。",
+      "description": "七牛云实名认证个人每日免费调用 Conatus 融合模型 1 亿 Tokens，支持代码辅助、工具调用和深度思考；活动到北京时间 12 月 31 日 23:59，随后停止调用。",
       "status": "active",
       "grade": "super",
       "quality_score": 87,
@@ -4587,12 +4641,12 @@
         "https://developer.qiniu.com/aitokenapi/12884/how-to-get-api-key"
       ],
       "discovered_at": "2026-10-24",
-      "verified_at": "2026-10-24",
-      "last_seen_at": "2026-10-24",
-      "last_reviewed_at": "2026-10-24",
-      "next_review_at": null,
-      "verification_note": "2026-10-24 官方活动页明确写明 10/24 00:00–11/30 23:59（北京时间）开放：个人实名认证即有 1 亿输入+输出 Tokens/日；无需单独申请，不要求为基础档充值。单笔实充 >¥100 才能升到 10 亿/日。活动仅限 qiniu/conatus-free，OpenAI Chat Completions 与 Anthropic Messages 兼容，API 地址 api.qnaigc.com；额度耗尽停止调用且不会扣款。官方称由多个顶级模型融合，未公布底层型号和公开性能测试；本站未创建账户或调用，不宣称已实领、实际可达 1 亿或性能有独立验证。未见当日独立实领反馈。",
-      "review_result": "2026-10-24 官方现行个人免费额度、API 模型标识、领取步骤和终止时间均可核实；按 active/super 收录，实际模型质量、地区账号调用和限速仍待用户反馈。",
+      "verified_at": "2026-12-29",
+      "last_seen_at": "2026-12-29",
+      "last_reviewed_at": "2026-12-29",
+      "next_review_at": "2027-01-01",
+      "verification_note": "2026-10-24 官方活动页明确写明 当时显示开放至 11/30 23:59（北京时间）：个人实名认证即有 1 亿输入+输出 Tokens/日；无需单独申请，不要求为基础档充值。单笔实充 >¥100 才能升到 10 亿/日。活动仅限 qiniu/conatus-free，OpenAI Chat Completions 与 Anthropic Messages 兼容，API 地址 api.qnaigc.com；额度耗尽停止调用且不会扣款。官方称由多个顶级模型融合，未公布底层型号和公开性能测试；本站未创建账户或调用，不宣称已实领、实际可达 1 亿或性能有独立验证。未见当日独立实领反馈。 2026-12-29 复查：七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。",
+      "review_result": "七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。",
       "review_history": [
         {
           "date": "2026-10-24",
@@ -4602,8 +4656,17 @@
             "https://www.qiniu.com/ai/model/qiniu/conatus-free",
             "https://developer.qiniu.com/aitokenapi/12884/how-to-get-api-key"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "result": "七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。",
+          "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+          "secondary_sources": [
+            "https://www.qiniu.com/ai/model/qiniu/conatus-free"
+          ]
         }
-      ]
+      ],
+      "expires_at": "2026-12-31T23:59:00+08:00"
     },
     {
       "id": "krafton-raon1-mini-preview-free-api-2026",
