@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-29T09:19:38+08:00",
+  "updated_at": "2026-12-30T09:05:00+08:00",
   "eggs": [
+    {
+      "id": "inferaft-deepseek-v41-flash-free-2026",
+      "name": "Inferaft · DeepSeek V4.1 Flash 每日 1000 万 Tokens",
+      "type": "官方推理平台",
+      "description": "DeepSeek V4.1 Flash 每日最多 1000 万 Tokens，Google 登录免绑卡。限前 2.5 万个工作区及平台算力，适合短期编程测试。",
+      "status": "active",
+      "grade": "premium",
+      "quality_score": 79,
+      "quality_breakdown": {
+        "free_api_value": 31,
+        "model_usefulness": 23,
+        "claim_convenience": 17,
+        "validity_and_limits": 8
+      },
+      "grade_reason": "赠量大且适合编程；限量、共享算力及短期限降低可获得性。",
+      "credits": "每日最高 1000 万 Tokens，任意 5 小时最多 400 万；同一工作区并发上限 2。限时至 2027-01-08 UTC（北京时间 1 月 9 日 08:00 恢复标准限额，标准额度未公布）。",
+      "models": [
+        "DeepSeek V4.1 Flash 1214 (`deepseek-v4.1-flash`)，1M 上下文"
+      ],
+      "requirements": "Google 登录个人账户，每人一个账号；前 25000 个工作区，取决于平台容量。控制台创建 API Key。中国大陆可访问性、名额剩余及实际到账未实测。",
+      "payment_required": "免费档无需绑卡或充值；其他模型使用计划或余额，未有可用额度时请求失败。",
+      "url": "https://inferaft.com/models/deepseek-v4.1-flash",
+      "official_source_url": "https://inferaft.com/pricing",
+      "claim_url": "https://inferaft.com/dashboard",
+      "evidence_urls": [
+        "https://inferaft.com/pricing",
+        "https://inferaft.com/models/deepseek-v4.1-flash",
+        "https://inferaft.com/docs",
+        "https://inferaft.com/terms"
+      ],
+      "discovered_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "last_reviewed_at": "2026-12-30",
+      "last_seen_at": "2026-12-30",
+      "next_review_at": "2027-01-09",
+      "expiration": "2027-01-09T00:00:00Z",
+      "verification_note": "官方模型卡、定价 FAQ 与控制台入口一致，公开文档提供 OpenAI Chat Completions、Responses 和 Anthropic Messages API，条款限制每人一个账号。平台称在美国、芬兰运行；不是购买充值返利。未登录、领取或发送推理请求，无法确认剩余名额。仅记录该活动额度，1 月 9 日 UTC 恢复标准限制，不能认定届时所有免费服务结束。",
+      "review_result": "活动规则和申请入口公开可查；名额和账户实际资格未验证。",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "核实官方价格、模型卡、API 文档及控制台入口；当期限时活动每日 10M，5 小时 4M，前 25,000 工作区及容量限制；未领取或调用。",
+          "source_url": "https://inferaft.com/pricing",
+          "secondary_sources": [
+            "https://inferaft.com/models/deepseek-v4.1-flash",
+            "https://inferaft.com/docs",
+            "https://inferaft.com/terms"
+          ]
+        }
+      ]
+    },
     {
       "id": "tencent-edgeone-makers-models-free-2026",
       "name": "腾讯 EdgeOne Makers 内置模型 API · 50 万 Tokens",
@@ -624,17 +675,17 @@
     {
       "id": "inception-mercury-trial-2026",
       "name": "Inception Mercury 免费 Tokens",
-      "description": "Mercury API 和控制台仅服务到官方标注的 12 月 28 日；之后无法调用或访问历史数据。已有用户请先导出用量和账单记录。",
+      "description": "Mercury API 与控制台已超过官方公告的服务截止日期（2026 年 12 月 28 日），免费 Tokens 活动结束。",
       "credits": "官方 Quick Start 仍列新账户 1 亿 Tokens（另有旧模型页每个新 Key 1000 万的口径）；服务只开放至官方标注的 2026 年 12 月 28 日，公告未注明时区或具体时刻。",
       "models": [
         "mercury-3（1M 上下文；推理、工具调用与结构化输出）"
       ],
       "requirements": "注册 Inception Platform 个人账户并创建 API Key；官方 Quick Start 明确无需支付信息。中国大陆地区资格与实际到账未实测。",
       "payment_required": "否（Quick Start 明确无需支付信息；超出免费额度后继续使用才需添加支付信息）",
-      "status": "active",
-      "grade": "super",
-      "grade_reason": "官方现行新账户 1 亿免费 Mercury 3 API Tokens、无需支付信息；模型适合通用与编程场景。",
-      "quality_score": 91,
+      "status": "expired",
+      "grade": null,
+      "grade_reason": null,
+      "quality_score": null,
       "discovered_at": "2026-09-20",
       "verified_at": "2026-11-05",
       "url": "https://docs.inceptionlabs.ai/get-started",
@@ -651,9 +702,9 @@
         "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
         "https://docs.inceptionlabs.ai/support/wind-down"
       ],
-      "last_reviewed_at": "2026-12-28",
+      "last_reviewed_at": "2026-12-30",
       "last_seen_at": "2026-11-05",
-      "review_result": "官方公告确认 Mercury API 与控制台服务至 12 月 28 日，之后停止调用及历史数据访问；公告未给具体停服时刻和时区。未提前标为已结束。",
+      "review_result": "2026-12-30 复核官方停服公告与 Quick Start，仍明确服务仅持续至 2026-12-28，公告未注明具体时刻或时区；现已过公告日期，未发现延期，按官方安排标记已失效。未实测停服后的 API。",
       "review_history": [
         {
           "date": "2026-10-22",
@@ -679,9 +730,19 @@
           "secondary_sources": [
             "https://docs.inceptionlabs.ai/get-started"
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "result": "2026-12-30 复核官方停服公告与 Quick Start，仍明确服务仅持续至 2026-12-28，公告未注明具体时刻或时区；现已过公告日期，未发现延期，按官方安排标记已失效。未实测停服后的 API。",
+          "source_url": "https://docs.inceptionlabs.ai/support/wind-down",
+          "secondary_sources": [
+            "https://docs.inceptionlabs.ai/get-started"
+          ]
         }
       ],
-      "next_review_at": "2026-12-29"
+      "next_review_at": null,
+      "expired_at": "2026-12-28",
+      "expiration_reason": "官方公告确认服务仅持续至 2026-12-28；未注明具体时间、时区；未发现延期。"
     },
     {
       "id": "scaleway-1m-2026",
