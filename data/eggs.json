@@ -1,29 +1,24 @@
 {
-  "updated_at": "2026-12-30T09:05:00+08:00",
+  "updated_at": "2026-12-31T09:22:21+08:00",
   "eggs": [
     {
       "id": "inferaft-deepseek-v41-flash-free-2026",
       "name": "Inferaft · DeepSeek V4.1 Flash 每日 1000 万 Tokens",
       "type": "官方推理平台",
-      "description": "DeepSeek V4.1 Flash 每日最多 1000 万 Tokens，Google 登录免绑卡。限前 2.5 万个工作区及平台算力，适合短期编程测试。",
-      "status": "active",
-      "grade": "premium",
-      "quality_score": 79,
-      "quality_breakdown": {
-        "free_api_value": 31,
-        "model_usefulness": 23,
-        "claim_convenience": 17,
-        "validity_and_limits": 8
-      },
-      "grade_reason": "赠量大且适合编程；限量、共享算力及短期限降低可获得性。",
-      "credits": "每日最高 1000 万 Tokens，任意 5 小时最多 400 万；同一工作区并发上限 2。限时至 2027-01-08 UTC（北京时间 1 月 9 日 08:00 恢复标准限额，标准额度未公布）。",
+      "description": "Inferaft 已停止发放每日免费文本 Tokens。DeepSeek V4.1 Flash 的每日 1000 万限额不再适用。",
+      "status": "expired",
+      "grade": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "grade_reason": null,
+      "credits": "原活动每日上限 1000 万、每 5 小时 400 万 Tokens；官方已宣布结束。",
       "models": [
         "DeepSeek V4.1 Flash 1214 (`deepseek-v4.1-flash`)，1M 上下文"
       ],
-      "requirements": "Google 登录个人账户，每人一个账号；前 25000 个工作区，取决于平台容量。控制台创建 API Key。中国大陆可访问性、名额剩余及实际到账未实测。",
-      "payment_required": "免费档无需绑卡或充值；其他模型使用计划或余额，未有可用额度时请求失败。",
+      "requirements": "原活动限前 2.5 万个工作区，现已结束。",
+      "payment_required": "目前文本请求需要预付额度、订阅或适用的通行证。",
       "url": "https://inferaft.com/models/deepseek-v4.1-flash",
-      "official_source_url": "https://inferaft.com/pricing",
+      "official_source_url": "https://inferaft.com/terms",
       "claim_url": "https://inferaft.com/dashboard",
       "evidence_urls": [
         "https://inferaft.com/pricing",
@@ -33,12 +28,12 @@
       ],
       "discovered_at": "2026-12-30",
       "verified_at": "2026-12-30",
-      "last_reviewed_at": "2026-12-30",
+      "last_reviewed_at": "2026-12-31",
       "last_seen_at": "2026-12-30",
-      "next_review_at": "2027-01-09",
-      "expiration": "2027-01-09T00:00:00Z",
-      "verification_note": "官方模型卡、定价 FAQ 与控制台入口一致，公开文档提供 OpenAI Chat Completions、Responses 和 Anthropic Messages API，条款限制每人一个账号。平台称在美国、芬兰运行；不是购买充值返利。未登录、领取或发送推理请求，无法确认剩余名额。仅记录该活动额度，1 月 9 日 UTC 恢复标准限制，不能认定届时所有免费服务结束。",
-      "review_result": "活动规则和申请入口公开可查；名额和账户实际资格未验证。",
+      "next_review_at": null,
+      "expiration": "2026-12-30",
+      "verification_note": "现行服务条款明确每日免费文本 Tokens 于 2026 年 12 月 30 日结束。定价页和模型页未再列出原活动，不再沿用原定 1 月 9 日的结束时间。 历史记录：官方模型卡、定价 FAQ 与控制台入口一致，公开文档提供 OpenAI Chat Completions、Responses 和 Anthropic Messages API，条款限制每人一个账号。平台称在美国、芬兰运行；不是购买充值返利。未登录、领取或发送推理请求，无法确认剩余名额。仅记录该活动额度，1 月 9 日 UTC 恢复标准限制，不能认定届时所有免费服务结束。",
+      "review_result": "现行服务条款明确每日免费文本 Tokens 于 2026 年 12 月 30 日结束。定价页和模型页未再列出原活动，不再沿用原定 1 月 9 日的结束时间。",
       "review_history": [
         {
           "date": "2026-12-30",
@@ -49,8 +44,19 @@
             "https://inferaft.com/docs",
             "https://inferaft.com/terms"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "现行服务条款明确每日免费文本 Tokens 于 2026 年 12 月 30 日结束。定价页和模型页未再列出原活动，不再沿用原定 1 月 9 日的结束时间。",
+          "source_url": "https://inferaft.com/terms",
+          "secondary_sources": [
+            "https://inferaft.com/models/deepseek-v4.1-flash",
+            "https://inferaft.com/pricing"
+          ]
         }
-      ]
+      ],
+      "expired_at": "2026-12-30",
+      "expiration_reason": "现行服务条款明确每日免费文本 Tokens 于 2026 年 12 月 30 日结束。定价页和模型页未再列出原活动，不再沿用原定 1 月 9 日的结束时间。"
     },
     {
       "id": "tencent-edgeone-makers-models-free-2026",
@@ -1979,16 +1985,16 @@
       "id": "scnet-maas-10m-new-user-2026",
       "name": "国家超算互联网 MaaS 新客 1000 万 Tokens",
       "type": "官方模型推理平台",
-      "description": "新客可通过公开入口申请免费 1000 万 GLM-5.3-Flash API Tokens，领取后 30 天有效；活动至 11 月 10 日，限量发放。",
+      "description": "国家超算互联网新客可领 1000 万 Tokens，到账后 30 天有效。免费包用完会自动扣减现金余额。",
       "status": "active",
       "credits": "新用户免费 1000 万 GLM-5.3-Flash Tokens（1024K），领取后 30 天有效，限量、每自然人一次；实际发放型号可能随供应调整，未实测到账。",
       "models": [
         "GLM-5.3-Flash"
       ],
-      "requirements": "仅活动期间首次注册超算互联网平台的个人用户；官方活动期限 2026-08-13 至 2026-11-10 23:59，实名/手机号关联识别、限量；库存、实际到账、绑卡/预充值及地区资格未实测。",
+      "requirements": "仅活动期间首次注册超算互联网平台的个人用户；官方活动期限 2026-08-13 至 2027-02-28 23:59，实名/手机号关联识别、限量；库存、实际到账、绑卡/预充值及地区资格未实测。",
       "discovered_at": "2026-10-09",
-      "verified_at": "2026-11-05",
-      "verification_note": "2026-10-22 核对官方活动规则与公开领取按钮：活动至 2026-11-10 23:59，新客免费 1000 万 GLM-5.3-Flash API Tokens，领取后 30 天有效。HTML 中的“活动已结束”是默认隐藏模板：CSS 为 display:none，仅 .on 状态显示，JS 未初始化显示结束层；此前把模板文本写成当前弹窗状态的判断不成立，旧复核记录保留。当前官方活动和公开入口成立，转为 active，暂评 premium；限量库存、实际到账、可能调整的发放型号、绑卡/预充值及地区资格未实测。免费额度用尽后会扣现金余额。 2026-11-05 复核官方 MaaS 活动页：当前展示新客免费 1000 万 GLM-5.3-Flash Tokens、1024K 上下文及免费领取入口；规则仍写活动至 2026-11-10 23:59、仅活动期新注册账号、限量先到先得、到账后 30 天有效。免费包用尽会自动扣现金余额。页面文本仍含“活动已结束”提示，与规则日期/领取入口冲突；未注册新账号验证实际领取，继续依据当前规则和领取入口维持 active + premium，并记录冲突。",
+      "verified_at": "2026-12-31",
+      "verification_note": "2026-10-22 核对官方活动规则与公开领取按钮：活动至 2026-11-10 23:59，新客免费 1000 万 GLM-5.3-Flash API Tokens，领取后 30 天有效。HTML 中的“活动已结束”是默认隐藏模板：CSS 为 display:none，仅 .on 状态显示，JS 未初始化显示结束层；此前把模板文本写成当前弹窗状态的判断不成立，旧复核记录保留。当前官方活动和公开入口成立，转为 active，暂评 premium；限量库存、实际到账、可能调整的发放型号、绑卡/预充值及地区资格未实测。免费额度用尽后会扣现金余额。 2026-11-05 复核官方 MaaS 活动页：当前展示新客免费 1000 万 GLM-5.3-Flash Tokens、1024K 上下文及免费领取入口；规则仍写活动至 2026-11-10 23:59、仅活动期新注册账号、限量先到先得、到账后 30 天有效。免费包用尽会自动扣现金余额。页面文本仍含“活动已结束”提示，与规则日期/领取入口冲突；未注册新账号验证实际领取，继续依据当前规则和领取入口维持 active + premium，并记录冲突。 2026-12-31 复查：MaaS 专场现行规则已延至 2027 年 2 月 28 日 23:59。新客尝鲜仍列 GLM-5.3-Flash，限量，每人一次，实际型号可能调整；未实领。",
       "url": "https://www.scnet.cn/home/subject/maas/index.html",
       "official_source_url": "https://www.scnet.cn/home/subject/maas/index.html",
       "claim_url": "https://www.scnet.cn/home/subject/maas/index.html",
@@ -2002,11 +2008,11 @@
       "grade": "premium",
       "grade_reason": "现行高价值模型 API 赠额成立；库存、发放型号、支付与地区条件尚未完整核验，暂不满足 Super 低门槛要求。",
       "quality_score": 70,
-      "last_reviewed_at": "2026-11-05",
-      "next_review_at": null,
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": "2027-03-01",
       "review_started_at": "2026-10-09",
-      "review_attempts": 10,
-      "review_result": "11月5日官方活动页仍列 1000 万 GLM-5.3-Flash 新客免费包、领取入口和 11月10日截止规则；限量、30天有效、用尽自动扣现金。页面含活动结束提示但与规则冲突，未做实领，维持 active + premium，临近截止继续复核。",
+      "review_attempts": 11,
+      "review_result": "MaaS 专场现行规则已延至 2027 年 2 月 28 日 23:59。新客尝鲜仍列 GLM-5.3-Flash，限量，每人一次，实际型号可能调整；未实领。",
       "review_history": [
         {
           "date": "2026-10-09",
@@ -2072,6 +2078,12 @@
           "secondary_sources": [
             "https://www.scnet.cn/home/subject/center/index.html"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "MaaS 专场现行规则已延至 2027 年 2 月 28 日 23:59。新客尝鲜仍列 GLM-5.3-Flash，限量，每人一次，实际型号可能调整；未实领。",
+          "source_url": "https://www.scnet.cn/home/subject/maas/index.html",
+          "secondary_sources": []
         }
       ],
       "quality_breakdown": {
@@ -2080,7 +2092,7 @@
         "claim_convenience": 13,
         "validity_and_limits": 8
       },
-      "last_seen_at": "2026-11-05"
+      "last_seen_at": "2026-12-31"
     },
     {
       "id": "siliconflow-realname-16-coupon-2026",
@@ -2732,11 +2744,11 @@
       "id": "hetzner-experiments-inference-free-2026",
       "name": "Hetzner Experiments 免费推理 API",
       "type": "正规云服务商官方实验型模型 API",
-      "description": "Hetzner 实验平台免费开放 OpenAI 兼容推理 API，提供 Qwen3.8-27B 和 Qwen3.6-35B-A3B；每分钟最多 10 次请求，实验服务不保证持续可用。",
-      "status": "active",
-      "grade": "premium",
-      "grade_reason": "官方明确实验期免费、个人 Hetzner 客户可用且提供持续较宽松的 Token 速率额度；仅两款中型 Qwen、账号身份审核及实验期稳定性限制，不满足 Super 的强模型和低门槛要求",
-      "quality_score": 65,
+      "description": "Hetzner 的免费推理实验已结束，原 Qwen 模型 API 限额不再适用。",
+      "status": "expired",
+      "grade": null,
+      "grade_reason": null,
+      "quality_score": null,
       "credits": "实验阶段免费，无固定美元赠金或总 Tokens 包；每 API Key 限 60 秒 4,000,000 输入 Tokens、100,000 输出 Tokens、10 次请求；实验结束可调整或终止",
       "models": [
         "Qwen3.8-27B",
@@ -2745,7 +2757,7 @@
       "requirements": "面向 Hetzner 客户，需邮箱、真实个人联系信息和账单地址注册；可能需额外电话或身份证核验，也可能要求信用卡预付款作为身份核验替代方式；中国大陆账户开通与 API Key 实际调用尚未实测；无需为实验期推理 API 购买付费套餐",
       "payment_required": "API 实验期免费；注册身份核验可能要求证件或信用卡预付款，具体依账户审核",
       "url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
-      "official_source_url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
+      "official_source_url": "https://docs.hetzner.com/general/company-and-policy/experiments/experiments-platform/",
       "claim_url": "https://experiments.hetzner.com/inference",
       "source_type": "Hetzner 官方 Experiments 介绍、Inference API 文档、账号注册与反欺诈核验说明",
       "evidence_urls": [
@@ -2753,15 +2765,16 @@
         "https://docs.hetzner.com/general/company-and-policy/experiments/experiments-platform/",
         "https://docs.hetzner.com/general/billing-and-account-management/account-getting-started/",
         "https://docs.hetzner.com/general/security-and-identify/fraud-prevention-faq/",
-        "https://experiments.hetzner.com/inference"
+        "https://experiments.hetzner.com/inference",
+        "https://www.hetzner.com/blog/inference-experiment/"
       ],
       "discovered_at": "2026-10-13",
       "verified_at": "2026-11-05",
       "last_seen_at": "2026-11-05",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_at": "2026-11-06",
-      "verification_note": "2026-11-05 重新读取 Hetzner 官方 Inference API 文档：仍明确实验期免费、OpenAI 兼容端点及两款 Qwen 模型（262,144 上下文，文本/图像输入）；每 API Key 每 60 秒 4M 输入 Tokens、100K 输出 Tokens、10 次请求，未公布总额度或实验结束日期。官方明确不保证性能/可用性、无备份且不适用于生产。账号注册需有效邮箱、真实联系资料和账单地址，电话可选；反欺诈审核可能要求身份证件或信用卡预付款。未实测中国大陆开户、Key 或调用。",
-      "review_result": "11月5日复核官方现行文档：实验期间免费，OpenAI 兼容 API 仍列 Qwen3.6-35B-A3B-FP8 与 Qwen3.8-27B；每 Key 每 60 秒 4M 输入、100K 输出、10 次请求。实验服务无 SLA，账户注册及中国大陆实调未验证，维持 active/premium。",
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": null,
+      "verification_note": "Hetzner 官方实验平台文档确认免费推理实验已于 2026 年 12 月 8 日结束。 历史记录：2026-11-05 重新读取 Hetzner 官方 Inference API 文档：仍明确实验期免费、OpenAI 兼容端点及两款 Qwen 模型（262,144 上下文，文本/图像输入）；每 API Key 每 60 秒 4M 输入 Tokens、100K 输出 Tokens、10 次请求，未公布总额度或实验结束日期。官方明确不保证性能/可用性、无备份且不适用于生产。账号注册需有效邮箱、真实联系资料和账单地址，电话可选；反欺诈审核可能要求身份证件或信用卡预付款。未实测中国大陆开户、Key 或调用。",
+      "review_result": "Hetzner 官方实验平台文档确认免费推理实验已于 2026 年 12 月 8 日结束。",
       "review_history": [
         {
           "date": "2026-10-13",
@@ -2781,8 +2794,19 @@
             "https://docs.hetzner.com/general/security-and-identify/fraud-prevention-faq/",
             "https://experiments.hetzner.com/inference"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "Hetzner 官方实验平台文档确认免费推理实验已于 2026 年 12 月 8 日结束。",
+          "source_url": "https://docs.hetzner.com/general/company-and-policy/experiments/experiments-platform/",
+          "secondary_sources": [
+            "https://www.hetzner.com/blog/inference-experiment/"
+          ]
         }
-      ]
+      ],
+      "quality_breakdown": null,
+      "expired_at": "2026-12-08",
+      "expiration_reason": "Hetzner 官方实验平台文档确认免费推理实验已于 2026 年 12 月 8 日结束。"
     },
     {
       "id": "qwencloud-70m-multimodel-free-2026",
@@ -3978,23 +4002,18 @@
       "id": "iteracompute-qwen38-27b-30m-monthly-2026",
       "name": "IteraCompute Qwen3.8-27B 每月免费 3000 万 Tokens",
       "type": "正规推理平台（自托管开源模型）",
-      "description": "Qwen3.8-27B 每月免费 3000 万 API Tokens，128K 上下文，支持编程与工具调用；免绑卡，当前免费活动于 11 月 24 日结束，免费池高峰可能排队。",
-      "status": "active",
-      "grade": "super",
-      "quality_score": 83,
-      "quality_breakdown": {
-        "free_api_value": 32,
-        "model_usefulness": 17,
-        "claim_convenience": 24,
-        "validity_and_limits": 10
-      },
-      "grade_reason": "官方当期每月 3000 万免费模型 API Tokens、免绑卡和预充值，支持编程；该型号限免至 11 月 24 日，共享免费容量可能排队。",
+      "description": "Qwen3.8-27B 每月 3000 万 Tokens 的免充值活动已结束。新用户的 3 次控制台测试不是原 API 额度。",
+      "status": "expired",
+      "grade": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "grade_reason": null,
       "credits": "30,000,000 Tokens/月（输入、输出及推理合计；每月 1 日 00:00 UTC 重置，不结转；不自动付费超额）。当前 Qwen3.8-27B 免费活动截至 2026-11-24 00:00 太平洋时间（北京时间 11 月 24 日 16:00）。",
       "models": [
         "qwen/qwen3.8-27b（Qwen3.8-27B，免费档 128K 上下文，最高输出 8192 Tokens）"
       ],
-      "requirements": "个人邮箱注册并验证，或 Google 登录；免费档无需绑信用卡、无需充值或企业/学生审批。中国大陆新账号实际注册成功率、模型响应尚未由本站实测。",
-      "payment_required": "否（官方 Free 档无需绑卡或充值；$10/$50 充值仅用于提升 Qwen 免费配额；同平台 Kimi K3 Free 需先累计充值 $10，不包含在此免费档）",
+      "requirements": "原活动仅记录历史规则；当前新注册不能领取原免费包。",
+      "payment_required": "原免充值档已结束，当前充值奖励不计入免费 API 配额。",
       "url": "https://iteracompute.com/free/",
       "official_source_url": "https://iteracompute.com/free/",
       "claim_url": "https://platform.iteracompute.com/",
@@ -4005,15 +4024,16 @@
         "https://iteracompute.com/free-tier-terms/",
         "https://iteracompute.com/terms.html",
         "https://iteracompute.com/changelog/",
-        "https://aifree.dev/offer/iteracompute-free-qwen3-8-27b"
+        "https://aifree.dev/offer/iteracompute-free-qwen3-8-27b",
+        "https://iteracompute.com/integrations/openai-sdk/?model=z-ai%2Fglm-5.3-flash"
       ],
       "discovered_at": "2026-10-21",
       "verified_at": "2026-10-28",
       "last_seen_at": "2026-10-28",
-      "last_reviewed_at": "2026-10-28",
+      "last_reviewed_at": "2026-12-31",
       "next_review_at": null,
-      "verification_note": "2026-10-21 查官方 /free/（目录标注 10月21日更新）、/pricing/、Free Tier Terms 与官方 Changelog：Qwen3.8-27B 自托管 OpenAI 兼容 API，Free 无需充值，30M 输入+输出+推理 Tokens/月、160K TPM、128K 上下文、8192 最大输出；月底不结转、超额 429、共享队列无 SLA。官方 2026-10-15 服务条款称公司注册于中国重庆，个人可自助开户。独立目录 aifree.dev 10月19日人工核验同一免费档。未代用户开账号、未实际验证中国大陆邮箱可成功注册、额度到账或 API 响应；仅据官方公开条款判 active。官网新列 Kimi K3 Free 需要至少 $10 实际累计充值，不能混算进零充值额度。 2026-10-28 再查官方 /free/ 与 /pricing/：均明确 Qwen3.8-27B 免费活动在 2026-11-24 00:00 Pacific Time 结束（届时北京时间 16:00）；平台表示未来可能替换免费模型，但未保证零充值用户届时保留当前额度。现有 30M/月、128K、免绑卡仍可从官方当前页面核实，未做新账号或模型实调。",
-      "review_result": "10月28日官方免费页与定价页确认当前 3000 万/月 Qwen3.8-27B 免费 API 活动截止 11 月 24 日太平洋时间 00:00；保留 active/super，补充明确期限，未来免费型号/额度尚不保证。",
+      "verification_note": "官方免费页确认原活动已结束。截止前有净充值的老用户可能保留部分 Auto 权益，不属于新用户免充值档。 历史记录：2026-10-21 查官方 /free/（目录标注 10月21日更新）、/pricing/、Free Tier Terms 与官方 Changelog：Qwen3.8-27B 自托管 OpenAI 兼容 API，Free 无需充值，30M 输入+输出+推理 Tokens/月、160K TPM、128K 上下文、8192 最大输出；月底不结转、超额 429、共享队列无 SLA。官方 2026-10-15 服务条款称公司注册于中国重庆，个人可自助开户。独立目录 aifree.dev 10月19日人工核验同一免费档。未代用户开账号、未实际验证中国大陆邮箱可成功注册、额度到账或 API 响应；仅据官方公开条款判 active。官网新列 Kimi K3 Free 需要至少 $10 实际累计充值，不能混算进零充值额度。 2026-10-28 再查官方 /free/ 与 /pricing/：均明确 Qwen3.8-27B 免费活动在 2026-11-24 00:00 Pacific Time 结束（届时北京时间 16:00）；平台表示未来可能替换免费模型，但未保证零充值用户届时保留当前额度。现有 30M/月、128K、免绑卡仍可从官方当前页面核实，未做新账号或模型实调。",
+      "review_result": "官方免费页确认原活动已结束。截止前有净充值的老用户可能保留部分 Auto 权益，不属于新用户免充值档。",
       "review_history": [
         {
           "date": "2026-10-21",
@@ -4032,8 +4052,18 @@
           "secondary_sources": [
             "https://iteracompute.com/pricing/"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "官方免费页确认原活动已结束。截止前有净充值的老用户可能保留部分 Auto 权益，不属于新用户免充值档。",
+          "source_url": "https://iteracompute.com/free/",
+          "secondary_sources": [
+            "https://iteracompute.com/integrations/openai-sdk/?model=z-ai%2Fglm-5.3-flash"
+          ]
         }
-      ]
+      ],
+      "expired_at": "2026-11-24",
+      "expiration_reason": "官方免费页确认原活动已结束。截止前有净充值的老用户可能保留部分 Auto 权益，不属于新用户免充值档。"
     },
     {
       "id": "nvidia-nemotron35-super-vl-free-api-2026",
@@ -4567,7 +4597,7 @@
       "id": "baidu-qianfan-new-user-20cny-api-2026",
       "name": "百度千帆新客 ¥20 主流模型 API 代金券",
       "type": "官方云模型推理平台新用户 API 赠额",
-      "description": "百度千帆双 11 活动给首次注册的新用户 20 元模型 API 代金券，官方列出 DeepSeek-V4.1、GLM-5.3 等模型；适合做一轮小规模编程与推理测试。",
+      "description": "首次注册百度千帆并完成实名认证，官方文档列出 20 元代金券，有效期一个月。",
       "status": "active",
       "grade": "normal",
       "quality_score": 69,
@@ -4577,30 +4607,30 @@
         "claim_convenience": 20,
         "validity_and_limits": 10
       },
-      "grade_reason": "当期官方明确提供个人新客 ¥20 模型 API 代金券，强模型可用但额度较小，支付与期限细则未完整公开。",
-      "credits": "首次注册千帆赠 ¥20 模型服务代金券；官网双11活动页自 2026-10-20 开始，活动页面总体标注至 2026-11-30；代金券独立有效期和适用模型清单以领取界面为准。另有2025年官方文档列出的每模型100万Tokens旧方案，2026年是否叠加未确认，不计入本次额度。",
+      "grade_reason": "新客券可试用模型 API，面额有限，逐模型抵扣范围待确认。",
+      "credits": "新客实名认证赠 ¥20，券期一个月。与首购邀请奖励分开，不叠加旧版每模型免费额度。",
       "models": [
-        "DeepSeek-V4.1（2026双11活动页宣传可体验）",
-        "GLM-5.3（2026双11活动页宣传可体验）"
+        "千帆主流大模型 API（未公开本期逐模型抵扣清单）"
       ],
       "requirements": "百度千帆首次注册用户；官方文档首页注明新用户实名认证后送 ¥20；支持中国大陆个人账号。未使用新账号验证领券到账、支付方式、具体模型抵扣范围。",
       "payment_required": "当期官方活动称新客零门槛送 ¥20，但没有明确列出绑卡、充值和超额扣费规则；未实测，不能承诺免绑卡或免自动扣费。",
-      "url": "https://cloud.baidu.com/campaign/event/bigevent/index.html",
-      "official_source_url": "https://cloud.baidu.com/campaign/event/bigevent/index.html",
+      "url": "https://cloud.baidu.com/doc/qianfan/index.html?tab=guide",
+      "official_source_url": "https://cloud.baidu.com/doc/qianfan/index.html?tab=guide",
       "claim_url": "https://console.bce.baidu.com/qianfan/overview",
-      "source_type": "百度智能云 2026 双11 官方活动页、千帆官方文档与旧新客额度说明",
+      "source_type": "百度智能云千帆文档与 12 月年终活动页",
       "evidence_urls": [
         "https://cloud.baidu.com/campaign/event/bigevent/index.html",
         "https://cloud.baidu.com/doc/qianfan/index.html",
-        "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3mh3fw81w"
+        "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3mh3fw81w",
+        "https://cloud.baidu.com/doc/qianfan/index.html?tab=guide"
       ],
       "discovered_at": "2026-10-24",
-      "verified_at": "2026-10-24",
-      "last_seen_at": "2026-10-24",
-      "last_reviewed_at": "2026-10-24",
-      "next_review_at": null,
-      "verification_note": "2026-10-24 查百度智能云双11官网：页面标注10月20日至11月30日活动，明确首次注册千帆赠¥20代金券，用于主流模型并列举DeepSeek-V4.1、GLM-5.3；官方千帆文档入口说明新用户实名认证后可领。另核对2025-10-24发布的17模型各100万Tokens免费推理文档，但无法确认旧额度在2026新券活动下是否仍可叠加，不作为当期赠额宣称。新账户未实测；领券独立有效期、支付卡要求、超额扣费及实际可抵扣模型待核验。",
-      "review_result": "2026-10-24 官方当前¥20千帆模型API新客赠券成立，按 active/normal 收录；不把历史每模型100万Token叠加为当期权益。",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": "2027-01-01",
+      "verification_note": "2026-10-24 查百度智能云双11官网：页面标注10月20日至11月30日活动，明确首次注册千帆赠¥20代金券，用于主流模型并列举DeepSeek-V4.1、GLM-5.3；官方千帆文档入口说明新用户实名认证后可领。另核对2025-10-24发布的17模型各100万Tokens免费推理文档，但无法确认旧额度在2026新券活动下是否仍可叠加，不作为当期赠额宣称。新账户未实测；领券独立有效期、支付卡要求、超额扣费及实际可抵扣模型待核验。 2026-12-31 复查：千帆文档仍明确实名送 20 元及一个月有效期，12 月年终活动页亦列新客赠券；旧双 11 日期不能当作当前券的失效时间。未实际领券。",
+      "review_result": "千帆文档仍明确实名送 20 元及一个月有效期，12 月年终活动页亦列新客赠券；旧双 11 日期不能当作当前券的失效时间。未实际领券。",
       "review_history": [
         {
           "date": "2026-10-24",
@@ -4609,6 +4639,14 @@
           "secondary_sources": [
             "https://cloud.baidu.com/doc/qianfan/index.html",
             "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3mh3fw81w"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "千帆文档仍明确实名送 20 元及一个月有效期，12 月年终活动页亦列新客赠券；旧双 11 日期不能当作当前券的失效时间。未实际领券。",
+          "source_url": "https://cloud.baidu.com/doc/qianfan/index.html?tab=guide",
+          "secondary_sources": [
+            "https://cloud.baidu.com/campaign/event/bigevent/index.html"
           ]
         }
       ]
@@ -4675,7 +4713,7 @@
       "id": "qiniu-conatus-100m-daily-free-2026",
       "name": "七牛云 Conatus 每日 1 亿免费 API Tokens",
       "type": "正规云厂商官方限时免费融合模型 API",
-      "description": "七牛云实名认证个人每日免费调用 Conatus 融合模型 1 亿 Tokens，支持代码辅助、工具调用和深度思考；活动到北京时间 12 月 31 日 23:59，随后停止调用。",
+      "description": "七牛云 Conatus 融合模型每日免费 1 亿 Tokens，个人实名即可参加。活动延至北京时间 2027 年 1 月 31 日 23:59。",
       "status": "active",
       "grade": "super",
       "quality_score": 87,
@@ -4702,12 +4740,12 @@
         "https://developer.qiniu.com/aitokenapi/12884/how-to-get-api-key"
       ],
       "discovered_at": "2026-10-24",
-      "verified_at": "2026-12-29",
-      "last_seen_at": "2026-12-29",
-      "last_reviewed_at": "2026-12-29",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "last_reviewed_at": "2026-12-31",
       "next_review_at": "2027-01-01",
-      "verification_note": "2026-10-24 官方活动页明确写明 当时显示开放至 11/30 23:59（北京时间）：个人实名认证即有 1 亿输入+输出 Tokens/日；无需单独申请，不要求为基础档充值。单笔实充 >¥100 才能升到 10 亿/日。活动仅限 qiniu/conatus-free，OpenAI Chat Completions 与 Anthropic Messages 兼容，API 地址 api.qnaigc.com；额度耗尽停止调用且不会扣款。官方称由多个顶级模型融合，未公布底层型号和公开性能测试；本站未创建账户或调用，不宣称已实领、实际可达 1 亿或性能有独立验证。未见当日独立实领反馈。 2026-12-29 复查：七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。",
-      "review_result": "七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。",
+      "verification_note": "2026-10-24 官方活动页明确写明 当时显示开放至 11/30 23:59（北京时间）：个人实名认证即有 1 亿输入+输出 Tokens/日；无需单独申请，不要求为基础档充值。单笔实充 >¥100 才能升到 10 亿/日。活动仅限 qiniu/conatus-free，OpenAI Chat Completions 与 Anthropic Messages 兼容，API 地址 api.qnaigc.com；额度耗尽停止调用且不会扣款。官方称由多个顶级模型融合，未公布底层型号和公开性能测试；本站未创建账户或调用，不宣称已实领、实际可达 1 亿或性能有独立验证。未见当日独立实领反馈。 2026-12-29 复查：七牛云现行活动页和模型详情确认延至北京时间 2026-12-31 23:59；实名认证且未受风控限制的个人仍有每日 1 亿 Tokens，基础档无需充值；到期停止调用，不自动转付费。 2026-12-31 复查：活动规则的结束时间与常见问题均改为 2027 年 1 月 31 日 23:59（北京时间）。模型详情简介也写明延至 1 月底，页面内旧横幅仍写 12 月 31 日。基础档无需充值，额度耗尽或活动结束不自动转付费。",
+      "review_result": "活动规则的结束时间与常见问题均改为 2027 年 1 月 31 日 23:59（北京时间）。模型详情简介也写明延至 1 月底，页面内旧横幅仍写 12 月 31 日。基础档无需充值，额度耗尽或活动结束不自动转付费。",
       "review_history": [
         {
           "date": "2026-10-24",
@@ -4725,9 +4763,17 @@
           "secondary_sources": [
             "https://www.qiniu.com/ai/model/qiniu/conatus-free"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "活动规则的结束时间与常见问题均改为 2027 年 1 月 31 日 23:59（北京时间）。模型详情简介也写明延至 1 月底，页面内旧横幅仍写 12 月 31 日。基础档无需充值，额度耗尽或活动结束不自动转付费。",
+          "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+          "secondary_sources": [
+            "https://www.qiniu.com/ai/model/qiniu/conatus-free"
+          ]
         }
       ],
-      "expires_at": "2026-12-31T23:59:00+08:00"
+      "expires_at": "2027-01-31T23:59:00+08:00"
     },
     {
       "id": "krafton-raon1-mini-preview-free-api-2026",
@@ -5929,45 +5975,54 @@
     },
     {
       "id": "heygen-voice-turbo-free-tts-api-2026",
-      "name": "HeyGen Voice Turbo 免费语音生成 API（至 11 月 30 日）",
+      "name": "HeyGen Voice Turbo API 免费生成 3 次",
       "type": "官方 AI 语音模型 API 限时免费",
-      "description": "HeyGen 自研 Voice Turbo 语音合成模型限时开放免费 API，免绑卡，支持公开音色和即时克隆音色。共享容量，高峰可能返回 429。",
+      "description": "每个标准直连 API 工作区可免费生成 3 次语音。用完后如需继续，须另选付费型号。",
       "status": "active",
       "grade": "normal",
-      "quality_score": 62,
+      "quality_score": 49,
       "quality_breakdown": {
-        "free_api_value": 20,
+        "free_api_value": 5,
         "model_usefulness": 16,
         "claim_convenience": 23,
-        "validity_and_limits": 3
+        "validity_and_limits": 5
       },
-      "grade_reason": "官方免费语音模型 API 无需绑卡、可直接用 Key 调用，语音质量较好；但仅限语音合成、限免至 11 月底且共享容量无保障。",
-      "credits": "heygen-voice-1-turbo-free 文本转语音 API 每百万字符 $0，2026-11-30 截止；官方未公开固定免费字符总量，免费请求无需账户 credits 余额。其他 HeyGen 语音/视频模型不在此免费额度内。",
+      "grade_reason": "足够试听和调通接口，只有三次生成机会。",
+      "credits": "heygen-voice-1-turbo-free 前 3 次免费，按工作区计；共享容量，繁忙时可能返回 429。未公布续发或截止日期。",
       "models": [
         "heygen-voice-1-turbo-free（HeyGen Voice Turbo Free，文本转语音）"
       ],
-      "requirements": "个人可注册 HeyGen 账号并在平台创建 API Key；官方明确无需信用卡。支持公开音色与即时克隆音色（预览期间创建免费），不支持需购买名额的专业克隆。中国大陆/+86 账号资格和实际领取未登录实测。",
-      "payment_required": "否，HeyGen 官方明确免费模型无需信用卡或预充值；其他付费模型仍单独计费。",
+      "requirements": "个人 HeyGen 账号创建 API Key，标准直连 API 工作区可用；支持公开音色、即时音色。中国大陆注册和新号调用未实测。",
+      "payment_required": "免费型号无需信用卡或预充值，普通 Turbo 另行计费。",
       "url": "https://www.heygen.com/blog/heygen-voice-turbo",
       "official_source_url": "https://www.heygen.com/blog/heygen-voice-turbo",
       "claim_url": "https://platform.heygen.com/api-keys",
-      "source_type": "HeyGen 官方 2026-10-21 产品公告、开发者模型文档与 API Key 入口",
+      "source_type": "HeyGen 12 月 7 日修订的官方公告与开发者文档",
       "evidence_urls": [
         "https://www.heygen.com/blog/heygen-voice-turbo",
         "https://developers.heygen.com/docs/models/heygen-voice",
         "https://platform.heygen.com/api-keys"
       ],
       "discovered_at": "2026-10-29",
-      "verified_at": "2026-10-29",
-      "last_seen_at": "2026-10-29",
-      "last_reviewed_at": "2026-10-29",
-      "next_review_at": null,
-      "verification_note": "2026-10-29 直读 HeyGen 官方 10 月 21 日公告和开发者 HeyGen Voice 文档：明确 heygen-voice-1-turbo-free 在 2026-11-30 前免费、无需信用卡或 credits 余额；官方提供可访问的 API Key 入口及 POST /v3/models/audio/tts、/tts/stream 路由和 model ID，公开/即时克隆音色可用。共享容量可能 429，不能视为无上限保证；未注册新账户、未调用 API，也未验证中国大陆地区资格。仅语音 TTS，非强通用/编程模型，不评 Super。",
-      "review_result": "官方现行限免条款、API 模型 ID、领取入口和免卡要求已核实，active / normal；未实测账号、地区及实际生成。",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": "2027-01-07",
+      "verification_note": "2026-10-29 直读 HeyGen 官方 10 月 21 日公告和开发者 HeyGen Voice 文档：明确 heygen-voice-1-turbo-free 在 2026-11-30 前免费、无需信用卡或 credits 余额；官方提供可访问的 API Key 入口及 POST /v3/models/audio/tts、/tts/stream 路由和 model ID，公开/即时克隆音色可用。共享容量可能 429，不能视为无上限保证；未注册新账户、未调用 API，也未验证中国大陆地区资格。仅语音 TTS，非强通用/编程模型，不评 Super。 2026-12-31 复查：开发者文档和产品公告已将限时免费改为每标准直连 API 工作区 3 次生成；Key 入口为动态页面，未实际开通。",
+      "review_result": "开发者文档和产品公告已将限时免费改为每标准直连 API 工作区 3 次生成；Key 入口为动态页面，未实际开通。",
       "review_history": [
         {
           "date": "2026-10-29",
           "result": "读取 HeyGen 官方 10 月 21 日限免公告、开发者语音 API 文档与 API Key 入口，核实免费模型、无需信用卡、11 月 30 日截止和共享容量限制；未注册或实调，地区资格未核实。",
+          "source_url": "https://www.heygen.com/blog/heygen-voice-turbo",
+          "secondary_sources": [
+            "https://developers.heygen.com/docs/models/heygen-voice",
+            "https://platform.heygen.com/api-keys"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "开发者文档和产品公告已将限时免费改为每标准直连 API 工作区 3 次生成；Key 入口为动态页面，未实际开通。",
           "source_url": "https://www.heygen.com/blog/heygen-voice-turbo",
           "secondary_sources": [
             "https://developers.heygen.com/docs/models/heygen-voice",
@@ -7050,7 +7105,7 @@
       "id": "wechat-cloudbase-miniapp-hy3-1b-tokens-2026",
       "name": "微信 AI 小程序成长计划 · CloudBase 10 亿文本 Tokens",
       "type": "腾讯云官方小程序专项模型 API 免费配额",
-      "description": "二期申请成功后可用 10 亿文本 Tokens 和 10 万张图。资源包仅限小程序直调、小程序发起的云函数或云托管，以及云开发控制台。",
+      "description": "小程序成长计划二期报名到 12 月 31 日，三期定于 2027 年 1 月 1 日接续。每个小程序账号只能参加一次，已领的资源包按申请成功日算 6 个月。",
       "status": "active",
       "grade": "premium",
       "quality_score": 68,
@@ -7061,7 +7116,7 @@
         "validity_and_limits": 6
       },
       "grade_reason": "额度大、个人可申请，但仅适合微信小程序场景，不能作为通用 API 赠额。",
-      "credits": "2026 年二期报名至 12 月 31 日。申请成功后 6 个月有效，四款文本模型共享 10 亿 Tokens，另有 10 万张生图额度；每个小程序账号仅能参与一次。",
+      "credits": "二期、三期分别为每个符合条件的小程序提供 10 亿文本 Tokens 和 10 万张生图额度，不可跨期重复领。三期（2027-01-01 至 06-30）另设 14 亿视频 Tokens，需单独领取。",
       "models": [
         "hy4",
         "hy4-flash",
@@ -7069,12 +7124,12 @@
         "deepseek-v4.1-flash-1017",
         "hy-image-v3.5-preview"
       ],
-      "requirements": "个人或企业主体微信小程序账号；在微信公众平台「行业能力 → 小程序成长计划」报名，须创建或绑定微信云开发环境。非企业专属，个人可参加；账号注册、主体信息验证、实际报名及到账尚未登录实测。活动二期至 2026-12-31。",
+      "requirements": "个人或企业主体微信小程序账号；在微信公众平台「行业能力 → 小程序成长计划」报名，须创建或绑定微信云开发环境。非企业专属，个人可参加；账号注册、主体信息验证、实际报名及到账尚未登录实测。仅小程序直调、小程序发起的云函数或云托管、云开发控制台可抵扣；单次文本输入不得超过 50k Tokens。",
       "payment_required": "公开报名规则未列必须预充值或绑卡，未登录实测。外部 HTTP、网页 SDK、脚本、Codex 等不抵扣活动额度，可能改扣云开发套餐或直接失败。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "official_source_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "claim_url": "https://mp.weixin.qq.com/",
-      "source_type": "腾讯云 CloudBase 二期活动细则、调用来源治理公告与模型下线公告",
+      "source_type": "腾讯云 CloudBase 成长计划分期表、报名规则及调用来源治理公告",
       "evidence_urls": [
         "https://docs.cloudbase.net/ai/ai-inspire-plan",
         "https://docs.cloudbase.net/ai/ai-inspire-plan-rules",
@@ -7085,12 +7140,12 @@
         "https://docs.cloudbase.net/ai/announcement/deepseek-v4.1-flash-offline"
       ],
       "discovered_at": "2026-10-30",
-      "verified_at": "2026-12-25",
-      "last_seen_at": "2026-12-25",
-      "last_reviewed_at": "2026-12-25",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "last_reviewed_at": "2026-12-31",
       "next_review_at": "2027-01-01",
-      "verification_note": "腾讯云二期规则已移除 Hy3。12 月 24 日起，云函数或云托管必须由小程序发起才抵扣。官方另预告两版 DeepSeek V4.1 Flash 将于北京时间 2027 年 1 月 22 日 00:00 下线。未登录领取或实测调用。",
-      "review_result": "二期报名仍列至 2026 年 12 月 31 日，保持 active/premium。期末复查是否续办，并区分报名截止与已领取额度的有效期。",
+      "verification_note": "腾讯云二期规则已移除 Hy3。12 月 24 日起，云函数或云托管必须由小程序发起才抵扣。官方另预告两版 DeepSeek V4.1 Flash 将于北京时间 2027 年 1 月 22 日 00:00 下线。未登录领取或实测调用。 2026-12-31 复查：官方已预告三期，尚未到报名日。二期模型列表不变，三期文本模型列为 hy4、hy4-flash、deepseek-v4.1-flash-1214，生图 hy-image-v3.5；视频 pixverse-video-v7 需单领。次日核实开放情况，不将旧包视为自动续期。",
+      "review_result": "官方已预告三期，尚未到报名日。二期模型列表不变，三期文本模型列为 hy4、hy4-flash、deepseek-v4.1-flash-1214，生图 hy-image-v3.5；视频 pixverse-video-v7 需单领。次日核实开放情况，不将旧包视为自动续期。",
       "review_history": [
         {
           "date": "2026-10-30",
@@ -7109,6 +7164,14 @@
           "secondary_sources": [
             "https://docs.cloudbase.net/ai/ai-inspire-plan-usage-governance",
             "https://docs.cloudbase.net/ai/announcement/deepseek-v4.1-flash-offline"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "官方已预告三期，尚未到报名日。二期模型列表不变，三期文本模型列为 hy4、hy4-flash、deepseek-v4.1-flash-1214，生图 hy-image-v3.5；视频 pixverse-video-v7 需单领。次日核实开放情况，不将旧包视为自动续期。",
+          "source_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+          "secondary_sources": [
+            "https://docs.cloudbase.net/ai/ai-inspire-plan-rules"
           ]
         }
       ]
@@ -7647,20 +7710,15 @@
     },
     {
       "id": "stepfun-stepaudio3-all-models-free-until-nov8-2026",
-      "name": "阶跃星辰 StepAudio 3 全系列语音 API 限免（至 11 月 8 日）",
+      "name": "阶跃星辰 StepAudio 3 系列语音 API 限免",
       "type": "官方模型厂商 / 限时免费语音与音频 API",
-      "description": "StepAudio 3 的实时语音、语音合成、音频生成、音乐生成和语音识别 API 全系列限时免费，适合短期测试语音 Agent 和音频创作；11 月 9 日开始按量收费。",
-      "status": "active",
-      "grade": "normal",
-      "quality_score": 65,
-      "quality_breakdown": {
-        "free_api_value": 24,
-        "model_usefulness": 17,
-        "claim_convenience": 18,
-        "validity_and_limits": 6
-      },
-      "grade_reason": "官方现行定价明确五款语音 API 在 11 月 8 日前免费；仅专用音频模型、剩余一周左右且未公布统一免费用量上限，不按强通用/编程模型评级。",
-      "credits": "StepAudio 3 系列模型截至北京时间 2026-11-08 23:59:59 限时免费，2026-11-09 00:00:00 起按官方价格收费；未公布统一免费 Token/时长/字符总量或单账户配额。音色复刻/设计等独立增值能力是否包含在限免内未明确，不计入免费范围。",
+      "description": "StepAudio 3 限免已结束，实时语音、合成和识别等接口均已按量收费。",
+      "status": "expired",
+      "grade": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "grade_reason": null,
+      "credits": "限免截止于北京时间 2026 年 11 月 23 日中午 12 点，无现行免费包。",
       "models": [
         "stepaudio-3-realtime（实时语音交互）",
         "stepaudio-3-tts（文本转语音；不包含未确认免费的音色复刻/设计）",
@@ -7669,7 +7727,7 @@
         "stepaudio-3-asr-max（语音识别）"
       ],
       "requirements": "阶跃星辰官方开放平台提供个人 API Key 及公开注册入口；个人实名认证流程见官方文档索引。中国大陆个人可走公开注册流程，但本轮未完成账号注册/实名认证、模型调用或实际可用额度验证；未公布独立免费总量及账户限速。",
-      "payment_required": "现行官方定价将 StepAudio 3 系列在 11 月 8 日前列为限时免费，公开页面未写明必须预充值或绑卡才能调用；未完成账号级验证。11 月 9 日后恢复按量收费，使用前应注意付费余额和账单设置。",
+      "payment_required": "已恢复按量计费，原 11 月 9 日收费计划由最新定价公告取代。",
       "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
       "official_source_url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
       "claim_url": "https://platform.stepfun.com/",
@@ -7684,10 +7742,10 @@
       "discovered_at": "2026-11-01",
       "verified_at": "2026-11-01",
       "last_seen_at": "2026-11-01",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_at": "2026-11-07",
-      "verification_note": "2026-11-01 读取官方 API 定价：StepAudio 3 系列限时免费至北京时间 11 月 8 日 23:59:59，11 月 9 日 00:00:00 起按量收费；同页列 stepaudio-3-realtime/tts/gen/music/asr-max 五款 API 型号。官方计费概述确认个人 API Key，官网公开获取 Key 入口，文档索引列个人实名认证；未登录实测中国大陆个人领取、是否需绑卡/预充值、免费速率或具体生成结果。音色复刻/设计作为独立收费能力，未证实随系列免费，不宣传免费。非通用编程/推理模型，不满足 Super 硬门槛。",
-      "review_result": "官方当前限免价格、五款模型 ID、个人 API Key 入口及北京时间截止时刻已核实；账号级支付/实名与实际调用未实测，active / normal。",
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": null,
+      "verification_note": "官方语音计费页明确 StepAudio 3 系列于北京时间 2026 年 11 月 23 日 12:00 开始收费，限免已结束。 历史记录：2026-11-01 读取官方 API 定价：StepAudio 3 系列限时免费至北京时间 11 月 8 日 23:59:59，11 月 9 日 00:00:00 起按量收费；同页列 stepaudio-3-realtime/tts/gen/music/asr-max 五款 API 型号。官方计费概述确认个人 API Key，官网公开获取 Key 入口，文档索引列个人实名认证；未登录实测中国大陆个人领取、是否需绑卡/预充值、免费速率或具体生成结果。音色复刻/设计作为独立收费能力，未证实随系列免费，不宣传免费。非通用编程/推理模型，不满足 Super 硬门槛。",
+      "review_result": "官方语音计费页明确 StepAudio 3 系列于北京时间 2026 年 11 月 23 日 12:00 开始收费，限免已结束。",
       "review_history": [
         {
           "date": "2026-11-01",
@@ -7698,8 +7756,16 @@
             "https://platform.stepfun.com/",
             "https://www.stepfun.com/news/stepaudio-3"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "官方语音计费页明确 StepAudio 3 系列于北京时间 2026 年 11 月 23 日 12:00 开始收费，限免已结束。",
+          "source_url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+          "secondary_sources": []
         }
-      ]
+      ],
+      "expired_at": "2026-11-23",
+      "expiration_reason": "官方语音计费页明确 StepAudio 3 系列于北京时间 2026 年 11 月 23 日 12:00 开始收费，限免已结束。"
     },
     {
       "id": "bytez-free-1usd-four-weeks-open-models-2026",
@@ -7758,23 +7824,18 @@
       "id": "fish-audio-s21-pro-free-tts-until-nov30-2026",
       "name": "Fish Audio S2.1 Pro 免费语音合成 API（至 11 月 30 日）",
       "type": "官方语音模型厂商 / 限时免费 TTS API",
-      "description": "Fish Audio 的 S2.1 Pro 免费 API 支持中文等 83 种语言、语音克隆与长文本合成，没有固定字符硬上限；适合做游戏配音和语音 Agent 原型。",
-      "status": "active",
-      "grade": "premium",
-      "quality_score": 76,
-      "quality_breakdown": {
-        "free_api_value": 29,
-        "model_usefulness": 18,
-        "claim_convenience": 23,
-        "validity_and_limits": 6
-      },
-      "grade_reason": "官方定价明确当前高质量语音模型 API 为 $0、免绑卡，公平使用下无固定字符上限；仅限专用 TTS，且 11 月 30 日结束，不满足强通用/编程模型的 Super 门槛。",
+      "description": "S2.1 Pro 免费活动已结束。当前 s2.1-pro 是按量收费型号。",
+      "status": "expired",
+      "grade": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "grade_reason": null,
       "credits": "s2.1-pro-free API 价格 $0/百万 UTF-8 字节，公平使用政策下无固定字符总量；官方公告免费至 2026-11-30。其他付费 TTS/ASR/语音设计模型不包含在此免费档。",
       "models": [
         "s2.1-pro-free（Fish Audio S2.1 Pro 免费 TTS，支持 83 种语言及参考音频克隆）"
       ],
       "requirements": "个人开发者可从 Fish Audio 官方入口注册并获取 API Key；官方明确无需信用卡或预充值。免费模型为尽力而为服务，Starter 账户最多 5 个并发请求；中国大陆/+86 注册资格、实际新号调用未做账号级实测。免费请求可能用于改进模型，较大商业产品另有限制。",
-      "payment_required": "否。官方活动页明确 s2.1-pro-free 免费调用、无需绑卡；其他型号仍按量收费。",
+      "payment_required": "s2.1-pro 当前每百万 UTF-8 字节 15 美元。旧免费型号不再列入定价表。",
       "url": "https://fish.audio/zh-CN/blog/s2-1-pro-free-api/",
       "official_source_url": "https://fish.audio/zh-CN/blog/s2-1-pro-free-api/",
       "claim_url": "https://fish.audio/app/api-keys/",
@@ -7788,10 +7849,10 @@
       "discovered_at": "2026-11-01",
       "verified_at": "2026-11-01",
       "last_seen_at": "2026-11-01",
-      "last_reviewed_at": "2026-11-01",
-      "next_review_at": "2026-11-25",
-      "verification_note": "2026-11-01 读取 Fish Audio 官方免费 API 中文公告：S2.1 Pro Free 免绑卡，模型 ID s2.1-pro-free，83 种语言，公平使用下无固定字符硬上限，免费至 2026-11-30，公开提供 API Key 与 POST /v1/tts 示例。现行开发者定价表将 s2.1-pro-free 列为 $0/百万 UTF-8 字节；Starter 并发 5，服务无 SLA，数据可能用于模型改进。官网 API Key 页面为动态登录入口，未注册新账号、未实际发起请求或核验中国大陆资格。语音专用模型不评 Super。",
-      "review_result": "官方当前免费 API 价格、模型 ID、个人 API Key 入口、免卡与截止日期已交叉核实，active/premium；未做账户级实调。",
+      "last_reviewed_at": "2026-12-31",
+      "next_review_at": null,
+      "verification_note": "原活动公告列明免费至 11 月 30 日。12 月公告已转向 S3 Pro；现行定价只将 s3-pro-free 列为免费，不能套用到 S2.1。 历史记录：2026-11-01 读取 Fish Audio 官方免费 API 中文公告：S2.1 Pro Free 免绑卡，模型 ID s2.1-pro-free，83 种语言，公平使用下无固定字符硬上限，免费至 2026-11-30，公开提供 API Key 与 POST /v1/tts 示例。现行开发者定价表将 s2.1-pro-free 列为 $0/百万 UTF-8 字节；Starter 并发 5，服务无 SLA，数据可能用于模型改进。官网 API Key 页面为动态登录入口，未注册新账号、未实际发起请求或核验中国大陆资格。语音专用模型不评 Super。",
+      "review_result": "原活动公告列明免费至 11 月 30 日。12 月公告已转向 S3 Pro；现行定价只将 s3-pro-free 列为免费，不能套用到 S2.1。",
       "review_history": [
         {
           "date": "2026-11-01",
@@ -7802,8 +7863,18 @@
             "https://docs.fish.audio/overview/capabilities",
             "https://fish.audio/app/api-keys/"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "原活动公告列明免费至 11 月 30 日。12 月公告已转向 S3 Pro；现行定价只将 s3-pro-free 列为免费，不能套用到 S2.1。",
+          "source_url": "https://fish.audio/zh-CN/blog/s2-1-pro-free-api/",
+          "secondary_sources": [
+            "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+          ]
         }
-      ]
+      ],
+      "expired_at": "2026-11-30",
+      "expiration_reason": "原活动公告列明免费至 11 月 30 日。12 月公告已转向 S3 Pro；现行定价只将 s3-pro-free 列为免费，不能套用到 S2.1。"
     },
     {
       "id": "blade-shadow-5eur-new-customer-api-2026",
@@ -8028,18 +8099,13 @@
       "id": "hyperbolic-inference-1-credit-2026",
       "name": "Hyperbolic 新用户 $1 模型 API 赠额",
       "type": "官方推理平台",
-      "description": "完成手机号验证即可开通 OpenAI 兼容推理 API 并获一次性 $1 额度，可试用 DeepSeek V4.1 Flash、GLM-5.3 Flash 等模型。",
-      "status": "active",
-      "grade": "normal",
-      "grade_reason": "一次性额度较小，但可免绑卡试用多款实用的编程与推理模型 API。",
-      "quality_score": 58,
-      "quality_breakdown": {
-        "free_api_value": 8,
-        "model_usefulness": 24,
-        "claim_convenience": 18,
-        "validity_and_limits": 8
-      },
-      "credits": "一次性 $1 API credits，完成手机号验证后发放；无固定免费总量或续发。额度有效期未在现行官方文档明确。余额耗尽后，个人账户需一次性至少充值 $5 升级 Pro 才能继续调用；无订阅。",
+      "description": "Hyperbolic 现要求个人账户至少有 5 美元余额才可调用推理 API。旧版 1 美元赠额单独无法使用。",
+      "status": "excluded",
+      "grade": null,
+      "grade_reason": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "credits": "历史手机号验证赠 $1；现行文档未确认仍发放。",
       "models": [
         "deepseek-v4-flash-0731",
         "deepseek-v4.1-flash",
@@ -8047,25 +8113,25 @@
         "qwen3.8-27b",
         "mimo-v2.6-flash"
       ],
-      "requirements": "个人账户注册并验证邮箱；完成手机号验证后可调用 API 并获 $1 赠额。每个手机号只能用于验证一个 Hyperbolic 账户。中国大陆地区/手机号资格未在官方文档明确，需以注册和验证页面为准。",
-      "payment_required": "领取 $1 无需绑卡或预充值；额度耗尽后继续个人推理需一次性至少 $5 充值升级 Pro（无订阅）。",
+      "requirements": "个人账户受最低余额限制，组织密钥另有规则。",
+      "payment_required": "个人推理需余额至少 $5；充值最低 $5。",
       "discovered_at": "2026-11-05",
       "verified_at": "2026-11-05",
-      "last_reviewed_at": "2026-11-05",
+      "last_reviewed_at": "2026-12-31",
       "last_seen_at": "2026-11-05",
       "next_review_at": null,
       "url": "https://www.hyperbolic.ai/docs/inference/overview",
       "official_source_url": "https://www.hyperbolic.ai/docs/inference/overview",
       "claim_url": "https://app.hyperbolic.ai/",
-      "source_type": "官方推理 API 免费试用政策",
+      "source_type": "Hyperbolic 个人推理准入与计费文档",
       "evidence_urls": [
         "https://www.hyperbolic.ai/docs/inference/overview",
         "https://www.hyperbolic.ai/docs/faq/inference-models",
         "https://www.hyperbolic.ai/docs/general/billing-payments",
         "https://www.hyperbolic.ai/inference"
       ],
-      "verification_note": "2026-11-05 14:05（北京时间）核对 Hyperbolic 官方 Inference Overview、FAQ、Billing 与模型定价页：个人 Free Tier 完成手机号验证即可使用 OpenAI 兼容 API，并自动获一次性 $1 credits；每手机号只能验证一个账户。现行端点为 https://api.hyperbolic.ai/inference/v1，限 300 RPM/Key，余额须大于 0。官方模型目录列有 DeepSeek V4 Flash 0731、DeepSeek V4.1 Flash、GLM-5.3 Flash、Qwen3.8-27B、MiMo V2.6 Flash 等；额度耗尽后个人账户需一次性至少 $5 充值升级 Pro 才能继续。未公布 $1 额度有效期；未实测新账号到账、+86 地区资格或 API 调用。",
-      "review_result": "官方现行文档确认手机号验证后可用推理 API 并获一次性 $1 额度；可调用多款编程/推理模型，免绑卡但需手机号验证。金额较小，评 normal。",
+      "verification_note": "推理概述、常见问题和计费文档均要求个人账户余额至少 5 美元。未确认 1 美元赠金是否仍发放，即使单独获得也不足以使用个人推理 API，不再符合免充值调用条件。 历史记录：2026-11-05 14:05（北京时间）核对 Hyperbolic 官方 Inference Overview、FAQ、Billing 与模型定价页：个人 Free Tier 完成手机号验证即可使用 OpenAI 兼容 API，并自动获一次性 $1 credits；每手机号只能验证一个账户。现行端点为 https://api.hyperbolic.ai/inference/v1，限 300 RPM/Key，余额须大于 0。官方模型目录列有 DeepSeek V4 Flash 0731、DeepSeek V4.1 Flash、GLM-5.3 Flash、Qwen3.8-27B、MiMo V2.6 Flash 等；额度耗尽后个人账户需一次性至少 $5 充值升级 Pro 才能继续。未公布 $1 额度有效期；未实测新账号到账、+86 地区资格或 API 调用。",
+      "review_result": "推理概述、常见问题和计费文档均要求个人账户余额至少 5 美元。未确认 1 美元赠金是否仍发放，即使单独获得也不足以使用个人推理 API，不再符合免充值调用条件。",
       "review_history": [
         {
           "date": "2026-11-05",
@@ -8076,8 +8142,122 @@
             "https://www.hyperbolic.ai/docs/general/billing-payments",
             "https://www.hyperbolic.ai/inference"
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "result": "推理概述、常见问题和计费文档均要求个人账户余额至少 5 美元。未确认 1 美元赠金是否仍发放，即使单独获得也不足以使用个人推理 API，不再符合免充值调用条件。",
+          "source_url": "https://www.hyperbolic.ai/docs/inference/overview",
+          "secondary_sources": [
+            "https://www.hyperbolic.ai/docs/faq/inference-models",
+            "https://www.hyperbolic.ai/docs/general/billing-payments"
+          ]
         }
-      ]
+      ],
+      "exclusion_reason": "推理概述、常见问题和计费文档均要求个人账户余额至少 5 美元。未确认 1 美元赠金是否仍发放，即使单独获得也不足以使用个人推理 API，不再符合免充值调用条件。"
+    },
+    {
+      "id": "lg-k-exaone-25-free-api-2026",
+      "name": "LG K-EXAONE 2.5 免费开发者 API",
+      "type": "模型厂商官方 API",
+      "source_type": "LG AI Research 开放公告、EXAONE API 文档及平台使用条款",
+      "description": "LG 的长文本模型支持 1M 上下文，可自己做代码分析和工具调用实验。仅限非商业用途，不能接到产品里供他人调用。",
+      "credits": "个人可免费调用，按秒、分钟、日限流，具体配额见响应头，未公布固定总额或结束日期。使用数据分析授权可选，不授权也能用。",
+      "models": [
+        "K-EXAONE 2.5（k-exaone，纯文本，OpenAI 兼容，1,048,576 Tokens 上下文）"
+      ],
+      "requirements": "在 EXAONE API Platform 申请 Key，签发后 30 天有效。社区有中国大陆及香港注册受限反馈，未核实完整地区名单或实际开户。平台可使用输入输出进行训练，设置中可退出后续训练。",
+      "payment_required": "官方公告称取得 Key 即可免费使用；未列绑卡或预充值要求，未实测。",
+      "grade": "normal",
+      "quality_score": 59,
+      "quality_breakdown": {
+        "free_api_value": 17,
+        "model_usefulness": 23,
+        "claim_convenience": 10,
+        "validity_and_limits": 9
+      },
+      "grade_reason": "适合个人长上下文开发测试，注册地区和非商用条款限制了使用范围。",
+      "status": "active",
+      "discovered_at": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "url": "https://www.lgresearch.ai/news/view?seq=755",
+      "official_source_url": "https://www.lgresearch.ai/news/view?seq=755",
+      "claim_url": "https://docs.exaone.ai/en/docs/overview",
+      "evidence_urls": [
+        "https://www.lgresearch.ai/news/view?seq=755",
+        "https://docs.exaone.ai/en/docs/k-exaone",
+        "https://docs.exaone.ai/en/docs/rate-limits",
+        "https://docs.exaone.ai/en/terms/terms-of-service",
+        "https://ai.limzero.com/free/resources/k-exaone/"
+      ],
+      "verification_note": "LG 官方发布免费说明，平台可见 Get an API Key。核对模型 ID、限流文档和条款 2.1、2.3、3.4。社区反馈仅作地区提示，未注册或发起请求。",
+      "review_history": [
+        {
+          "date": "2026-12-31",
+          "result": "LG 官方发布免费说明，平台可见 Get an API Key。核对模型 ID、限流文档和条款 2.1、2.3、3.4。社区反馈仅作地区提示，未注册或发起请求。",
+          "source_url": "https://www.lgresearch.ai/news/view?seq=755",
+          "secondary_sources": [
+            "https://docs.exaone.ai/en/docs/k-exaone",
+            "https://docs.exaone.ai/en/docs/rate-limits",
+            "https://docs.exaone.ai/en/terms/terms-of-service",
+            "https://ai.limzero.com/free/resources/k-exaone/"
+          ]
+        }
+      ],
+      "last_reviewed_at": "2026-12-31",
+      "review_result": "LG 官方发布免费说明，平台可见 Get an API Key。核对模型 ID、限流文档和条款 2.1、2.3、3.4。社区反馈仅作地区提示，未注册或发起请求。",
+      "next_review_at": "2027-01-07"
+    },
+    {
+      "id": "fish-audio-s3-pro-free-tts-2026",
+      "name": "Fish Audio S3 Pro 限时免费语音 API",
+      "type": "模型厂商官方语音 API",
+      "source_type": "Fish Audio S3 Pro 发布公告、定价与 SDK 文档",
+      "description": "试用 S3 Pro 要指定 s3-pro-free，普通 s3-pro 按量收费。官方公告写明免费至 2026 年 12 月 31 日。",
+      "credits": "免费型号每百万 UTF-8 字节 $0，适用公平使用限制，未公开固定免费总量和截止时区。",
+      "models": [
+        "s3-pro-free（语音合成，免费档按 balanced 延迟运行）"
+      ],
+      "requirements": "注册并验证 Fish Audio 账号，在开发者控制台生成 Key。适合测试和原型开发，不含企业版延迟与数据保障。中国大陆开户资格待实测。",
+      "payment_required": "免费型号定价为零，文档支持未充值团队使用；实际绑卡验证未实测。",
+      "grade": "normal",
+      "quality_score": 50,
+      "quality_breakdown": {
+        "free_api_value": 16,
+        "model_usefulness": 16,
+        "claim_convenience": 17,
+        "validity_and_limits": 1
+      },
+      "grade_reason": "专用语音模型可试用，公告所列免费期已到最后一天。",
+      "status": "active",
+      "discovered_at": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "url": "https://fish.audio/blog/fish-audio-s3-pro/",
+      "official_source_url": "https://fish.audio/blog/fish-audio-s3-pro/",
+      "claim_url": "https://fish.audio/app/developers/api-keys/",
+      "evidence_urls": [
+        "https://fish.audio/blog/fish-audio-s3-pro/",
+        "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+        "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+        "https://docs.fish.audio/developer-guide/sdk-guide/quickstart"
+      ],
+      "verification_note": "官方公告列明限免日期，模型页和计费页均列独立免费型号；Key 页面可达，未登录调用。跨年需查是否续期。",
+      "review_history": [
+        {
+          "date": "2026-12-31",
+          "result": "官方公告列明限免日期，模型页和计费页均列独立免费型号；Key 页面可达，未登录调用。跨年需查是否续期。",
+          "source_url": "https://fish.audio/blog/fish-audio-s3-pro/",
+          "secondary_sources": [
+            "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+            "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+            "https://docs.fish.audio/developer-guide/sdk-guide/quickstart"
+          ]
+        }
+      ],
+      "last_reviewed_at": "2026-12-31",
+      "review_result": "官方公告列明限免日期，模型页和计费页均列独立免费型号；Key 页面可达，未登录调用。跨年需查是否续期。",
+      "next_review_at": "2027-01-01"
     }
   ],
   "grade_policy": {
