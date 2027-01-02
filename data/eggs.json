@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:22:46+08:00",
+  "updated_at": "2027-01-02T09:21:34+08:00",
   "eggs": [
     {
       "id": "inferaft-deepseek-v41-flash-free-2026",
@@ -177,24 +177,19 @@
       "id": "sybil-hub-free-inference-2026",
       "name": "Sybil Hub 限时免费模型 API",
       "type": "官方推理平台",
-      "description": "Sybil Hub 的 OpenAI 兼容 API 限时免费，能调用 GLM 5.3 Flash 等模型。免费请求内容可能被存储。",
-      "status": "active",
-      "grade": "premium",
-      "quality_score": 67,
-      "quality_breakdown": {
-        "free_api_value": 23,
-        "model_usefulness": 21,
-        "claim_convenience": 17,
-        "validity_and_limits": 6
-      },
-      "grade_reason": "有实用的模型 API，免费期短且限速，未公布统一可用的 Token 总额。",
-      "credits": "北京时间 2027 年 1 月 2 日 01:00 前 API 推理不扣额度；免费账号有速率和并发限制。活动结束后不设免费档。",
+      "description": "Sybil Hub 的模型 API 限时免费活动已结束。",
+      "status": "expired",
+      "grade": null,
+      "quality_score": null,
+      "quality_breakdown": null,
+      "grade_reason": null,
+      "credits": "原限免截止北京时间 2027 年 1 月 2 日 01:00。",
       "models": [
         "GLM 5.3 Flash (`zai-org/GLM-5.3-Flash`)",
         "Qwen2.5-72B-Instruct (`Qwen/Qwen2.5-72B-Instruct`)"
       ],
-      "requirements": "邮箱或 Google 注册个人 Hub 账号，完成验证后按官方指引创建 API Key；未确认各地区或所有新账号均可立即开通。",
-      "payment_required": "官方免费期指引只要求账号及 API Key，未列绑卡或充值步骤。",
+      "requirements": "注册入口仍可使用，不再提供这次限免。",
+      "payment_required": "目前按量使用需购买额度，最低 $10。",
       "url": "https://docs.sybil.com/guides/billing",
       "official_source_url": "https://sybil.com/pricing",
       "claim_url": "https://sybil.com/sign-up",
@@ -207,11 +202,11 @@
         "https://sybil.com/sign-up"
       ],
       "discovered_at": "2026-12-27",
-      "verified_at": "2027-01-01",
-      "last_reviewed_at": "2027-01-01",
-      "next_review_at": "2027-01-02",
-      "verification_note": "公开注册页、计费规则和两张模型卡可读，未注册或实调。官方截止为 2027 年 1 月 1 日 09:00（太平洋时间）。 2027-01-01 复查：定价页仍注明太平洋时间 1 月 1 日 09:00 截止，对应北京时间 1 月 2 日 01:00。计费文档确认限免包含 API，尚未到截止时刻。",
-      "review_result": "定价页仍注明太平洋时间 1 月 1 日 09:00 截止，对应北京时间 1 月 2 日 01:00。计费文档确认限免包含 API，尚未到截止时刻。",
+      "verified_at": "2027-01-02",
+      "last_reviewed_at": "2027-01-02",
+      "next_review_at": null,
+      "verification_note": "公开注册页、计费规则和两张模型卡可读，未注册或实调。官方截止为 2027 年 1 月 1 日 09:00（太平洋时间）。 2027-01-01 复查：定价页仍注明太平洋时间 1 月 1 日 09:00 截止，对应北京时间 1 月 2 日 01:00。计费文档确认限免包含 API，尚未到截止时刻。 2027-01-02 复查：计费文档写明 1 月 1 日开始收费，原定太平洋时间 09:00 已过。现行定价页明确没有免费档，按量购买额度从 $10 起；节日折扣不算免费 API。",
+      "review_result": "计费文档写明 1 月 1 日开始收费，原定太平洋时间 09:00 已过。现行定价页明确没有免费档，按量购买额度从 $10 起；节日折扣不算免费 API。",
       "last_seen_at": "2027-01-01",
       "review_history": [
         {
@@ -222,8 +217,19 @@
             "https://docs.sybil.com/guides/billing",
             "https://sybil.com/sign-up"
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "result": "计费文档写明 1 月 1 日开始收费，原定太平洋时间 09:00 已过。现行定价页明确没有免费档，按量购买额度从 $10 起；节日折扣不算免费 API。",
+          "source_url": "https://sybil.com/pricing",
+          "secondary_sources": [
+            "https://docs.sybil.com/guides/billing",
+            "https://sybil.com/sign-up"
+          ]
         }
-      ]
+      ],
+      "expired_at": "2027-01-02T01:00:00+08:00",
+      "expiration_reason": "官方限免已过截止时间，定价页确认没有免费套餐。"
     },
     {
       "id": "together-historical",
@@ -4366,10 +4372,10 @@
       "discovered_at": "2026-10-23",
       "verified_at": "2026-11-05",
       "last_seen_at": "2026-11-05",
-      "last_reviewed_at": "2027-01-01",
-      "next_review_at": "2027-01-02",
-      "verification_note": "2026-10-23 至 11-04 官方首页/定价页持续宣传新客 $5、手机验证、14 天有效；旧 $25 / 2 亿 Tokens 页面口径与当前活动不一致。 2026-11-05 直接打开官方 Pricing：仍明确“first $5 is on us”、手机验证领取、注册后 14 天未用余额失效；条款要求年满 18 岁并可能进行身份核验。公开注册入口可访问，兼容 API 示例存在。+86 手机号、实际到账、绑卡/预充值和免费额度可否直接消费仍未实测。按当前官方公开领取规则转 active + normal。 2027-01-01 复查：官网、定价和注册页均不再列原 $5 方案。旧索引不能证明现在可领，也没有明确终止公告，本次重新进入待核实。",
-      "review_result": "官网、定价和注册页均不再列原 $5 方案。旧索引不能证明现在可领，也没有明确终止公告，本次重新进入待核实。",
+      "last_reviewed_at": "2027-01-02",
+      "next_review_at": "2027-01-03",
+      "verification_note": "2026-10-23 至 11-04 官方首页/定价页持续宣传新客 $5、手机验证、14 天有效；旧 $25 / 2 亿 Tokens 页面口径与当前活动不一致。 2026-11-05 直接打开官方 Pricing：仍明确“first $5 is on us”、手机验证领取、注册后 14 天未用余额失效；条款要求年满 18 岁并可能进行身份核验。公开注册入口可访问，兼容 API 示例存在。+86 手机号、实际到账、绑卡/预充值和免费额度可否直接消费仍未实测。按当前官方公开领取规则转 active + normal。 2027-01-01 复查：官网、定价和注册页均不再列原 $5 方案。旧索引不能证明现在可领，也没有明确终止公告，本次重新进入待核实。 2027-01-02 复查：注册页可打开，定价页和快速入门只说明余额及充值。条款仍规定注册奖励 14 天后失效，但没承诺新客必得 $5。未找到近期可靠的免充值领取反馈，手机号、地区和适用型号仍待核实。",
+      "review_result": "注册页可打开，定价页和快速入门只说明余额及充值。条款仍规定注册奖励 14 天后失效，但没承诺新客必得 $5。未找到近期可靠的免充值领取反馈，手机号、地区和适用型号仍待核实。",
       "review_history": [
         {
           "date": "2026-10-23",
@@ -4500,10 +4506,20 @@
             "https://thegrid.ai/terms-of-use",
             "https://thegrid.ai/docs/start-here/introduction"
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "result": "注册页可打开，定价页和快速入门只说明余额及充值。条款仍规定注册奖励 14 天后失效，但没承诺新客必得 $5。未找到近期可靠的免充值领取反馈，手机号、地区和适用型号仍待核实。",
+          "source_url": "https://thegrid.ai/pricing",
+          "secondary_sources": [
+            "https://app.thegrid.ai/sign-up",
+            "https://thegrid.ai/terms-of-use",
+            "https://thegrid.ai/docs/start-here/quickstart"
+          ]
         }
       ],
       "review_started_at": "2026-10-23",
-      "review_attempts": 9,
+      "review_attempts": 10,
       "quality_breakdown": null
     },
     {
@@ -8237,14 +8253,14 @@
         "https://aioffers.in/offers/vikasit-ai-free-api-2026"
       ],
       "discovered_at": "2026-11-02",
-      "verified_at": "2026-11-05",
-      "last_seen_at": "2026-11-05",
-      "last_reviewed_at": "2026-11-05",
-      "next_review_at": "2026-11-06",
+      "verified_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "last_reviewed_at": "2027-01-02",
+      "next_review_at": "2027-01-16",
       "review_started_at": "2026-11-02",
-      "review_attempts": 1,
-      "verification_note": "2026-11-02 13:52 北京时间核查：官方 Inference 当前明确 2M Tokens/day、仅 vikasit-nova、GitHub 登录、免绑卡和 OpenAI 兼容 /v1/chat/completions；Pricing 同样写 Nova 免费。Get API key 跳转 /auth → auth.vikasit.ai/authorize，但本轮网页工具不能完成 OAuth；/v1/models 也无法读取，未创建 Key 或实调 API。官方 Terms/Privacy 标注法律模板待律师审阅，第三方 11月1日仅核对页面未实测推理。模型质量、实际免费配额、+86/地区、服务可靠性均待验证；因此 pending 且不评等级。 2026-11-05 17:28：重新核查官方 Inference/Pricing 与 API 示例，页面明确个人开发者 GitHub 登录、无需支付卡、每日 2M Tokens，并给出 `https://api.vikasit.ai/v1/chat/completions` 与模型 ID `vikasit-nova`；官方 API 说明支持 OpenAI SDK、streaming 与 tool calls。公开 OAuth 入口可见，但本轮未完成登录、创建 Key 或真实请求；+86/地区资格、实际限速和模型质量仍未独立验证。Terms 仍标注为待法律顾问审阅模板。依据官方现行自助领取与 API 文档将状态调整为 active、评级 premium；不评 Super。",
-      "review_result": "官方当前公开自助入口、GitHub 登录免卡、每日 2M 免费额度及 OpenAI 兼容 API/模型 ID 均已核实；未做账户级领取或 API 实调，地区、实际限速和模型质量待补。按公开规则设 active + premium，不评 Super。",
+      "review_attempts": 2,
+      "verification_note": "2026-11-02 13:52 北京时间核查：官方 Inference 当前明确 2M Tokens/day、仅 vikasit-nova、GitHub 登录、免绑卡和 OpenAI 兼容 /v1/chat/completions；Pricing 同样写 Nova 免费。Get API key 跳转 /auth → auth.vikasit.ai/authorize，但本轮网页工具不能完成 OAuth；/v1/models 也无法读取，未创建 Key 或实调 API。官方 Terms/Privacy 标注法律模板待律师审阅，第三方 11月1日仅核对页面未实测推理。模型质量、实际免费配额、+86/地区、服务可靠性均待验证；因此 pending 且不评等级。 2026-11-05 17:28：重新核查官方 Inference/Pricing 与 API 示例，页面明确个人开发者 GitHub 登录、无需支付卡、每日 2M Tokens，并给出 `https://api.vikasit.ai/v1/chat/completions` 与模型 ID `vikasit-nova`；官方 API 说明支持 OpenAI SDK、streaming 与 tool calls。公开 OAuth 入口可见，但本轮未完成登录、创建 Key 或真实请求；+86/地区资格、实际限速和模型质量仍未独立验证。Terms 仍标注为待法律顾问审阅模板。依据官方现行自助领取与 API 文档将状态调整为 active、评级 premium；不评 Super。 2027-01-02 复查：推理与定价页均列明 vikasit-nova 每账号每日 200 万 Tokens，免卡，受公平使用限制。公开开户入口跳转至 GitHub 登录；未登录，未测试地区、速率或到账。",
+      "review_result": "推理与定价页均列明 vikasit-nova 每账号每日 200 万 Tokens，免卡，受公平使用限制。公开开户入口跳转至 GitHub 登录；未登录，未测试地区、速率或到账。",
       "review_history": [
         {
           "date": "2026-11-02",
@@ -8279,6 +8295,15 @@
             "https://vikasit.ai/terms",
             "https://vikasit.ai/privacy",
             "https://aioffers.in/offers/vikasit-ai-free-api-2026"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "result": "推理与定价页均列明 vikasit-nova 每账号每日 200 万 Tokens，免卡，受公平使用限制。公开开户入口跳转至 GitHub 登录；未登录，未测试地区、速率或到账。",
+          "source_url": "https://vikasit.ai/inference",
+          "secondary_sources": [
+            "https://vikasit.ai/pricing",
+            "https://vikasit.ai/auth"
           ]
         }
       ]
@@ -8426,7 +8451,7 @@
         "https://docs.fish.audio/developer-guide/sdk-guide/quickstart",
         "https://fish.audio/developers/"
       ],
-      "verification_note": "官方公告列明限免日期，模型页和计费页均列独立免费型号；Key 页面可达，未登录调用。跨年需查是否续期。 2027-01-01 复查：发布公告没有延长日期，开发者页、模型文档和计费表仍列免费型号。暂撤有效评级，待核对续期或停用说明。未实调。",
+      "verification_note": "官方公告列明限免日期，模型页和计费页均列独立免费型号；Key 页面可达，未登录调用。跨年需查是否续期。 2027-01-01 复查：发布公告没有延长日期，开发者页、模型文档和计费表仍列免费型号。暂撤有效评级，待核对续期或停用说明。未实调。 2027-01-02 复查：原公告截止日已过，模型页和定价表仍把 s3-pro-free 列为公平使用限制下的零价测试型号。Key 入口可访问，未查到明确的续期、停用说明或跨年后免充值实调反馈；地区和新账号门槛未确认。",
       "review_history": [
         {
           "date": "2026-12-31",
@@ -8447,13 +8472,24 @@
             "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
             "https://fish.audio/developers/"
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "result": "原公告截止日已过，模型页和定价表仍把 s3-pro-free 列为公平使用限制下的零价测试型号。Key 入口可访问，未查到明确的续期、停用说明或跨年后免充值实调反馈；地区和新账号门槛未确认。",
+          "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+          "secondary_sources": [
+            "https://fish.audio/blog/fish-audio-s3-pro/",
+            "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+            "https://docs.fish.audio/developer-guide/sdk-guide/quickstart",
+            "https://fish.audio/app/developers/api-keys/"
+          ]
         }
       ],
-      "last_reviewed_at": "2027-01-01",
-      "review_result": "发布公告没有延长日期，开发者页、模型文档和计费表仍列免费型号。暂撤有效评级，待核对续期或停用说明。未实调。",
-      "next_review_at": "2027-01-02",
+      "last_reviewed_at": "2027-01-02",
+      "review_result": "原公告截止日已过，模型页和定价表仍把 s3-pro-free 列为公平使用限制下的零价测试型号。Key 入口可访问，未查到明确的续期、停用说明或跨年后免充值实调反馈；地区和新账号门槛未确认。",
+      "next_review_at": "2027-01-03",
       "review_started_at": "2027-01-01",
-      "review_attempts": 1
+      "review_attempts": 2
     },
     {
       "id": "vercel-beam-contributor-2027",
@@ -8565,6 +8601,65 @@
             "https://kado.so/docs/what-not-to-use-it-for",
             "https://kado.so/legal/terms",
             "https://kado.so/docs/data-retention-and-privacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ksyun-starflow-model-api-quota-2027",
+      "name": "金山云星流 · 文本与视觉理解模型各 100 万 Tokens",
+      "type": "官方云服务 / 模型推理 API",
+      "description": "开通后按模型分别送额度。只想试用的话，记得给每个模型打开「免费额度用尽自动禁用」。",
+      "status": "active",
+      "grade": "premium",
+      "quality_score": 76,
+      "quality_breakdown": {
+        "free_api_value": 24,
+        "model_usefulness": 23,
+        "claim_convenience": 19,
+        "validity_and_limits": 10
+      },
+      "grade_reason": "可分别试用多款主流模型，适合横向比较；额度不能合并给单一模型使用。",
+      "credits": "主账号每个文本模型、视觉理解模型获 100 万 Tokens，开通后自动发放，优先抵扣。图片和视频生成不参加。未注明过期日或周期刷新。",
+      "models": [
+        "deepseek-v4.1-flash",
+        "qwen3.8-max",
+        "glm-5.4",
+        "kimi-k3.1-pro",
+        "minimax-m3"
+      ],
+      "requirements": "金山云国内站，支持成年个人。完成实名认证后，在星流控制台开通服务及所需模型，创建 API Key。其他地区资格未核实。",
+      "payment_required": "开通本身免费，官方步骤未列绑卡或预充值。额度用尽继续调用按量后付费，账号欠费也会阻断其他模型的免费调用。",
+      "discovered_at": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "last_reviewed_at": "2027-01-02",
+      "next_review_at": "2027-01-09",
+      "url": "https://docs.ksyun.com/documents/45809?type=3",
+      "official_source_url": "https://docs.ksyun.com/documents/45809?type=3",
+      "claim_url": "https://starflow.console.ksyun.com/",
+      "source_type": "金山云开通指南、额度管理、计费表与星流服务协议",
+      "evidence_urls": [
+        "https://docs.ksyun.com/documents/45809?type=3",
+        "https://docs.ksyun.com/documents/45801?type=3",
+        "https://docs.ksyun.com/documents/45803?type=3",
+        "https://docs.ksyun.com/documents/44866",
+        "https://docs.ksyun.com/documents/45804",
+        "https://starflow.console.ksyun.com/"
+      ],
+      "verification_note": "官方开通、额度及计费文档确认每个适用模型独立发放，按量计费表列有下列型号。服务协议覆盖成年个人，控制台入口可达。未登录、未创建密钥，未核实具体账户到账、地域限制或额度有效期。",
+      "review_result": "官方开通、额度及计费文档确认每个适用模型独立发放，按量计费表列有下列型号。服务协议覆盖成年个人，控制台入口可达。未登录、未创建密钥，未核实具体账户到账、地域限制或额度有效期。",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "result": "官方开通、额度及计费文档确认每个适用模型独立发放，按量计费表列有下列型号。服务协议覆盖成年个人，控制台入口可达。未登录、未创建密钥，未核实具体账户到账、地域限制或额度有效期。",
+          "source_url": "https://docs.ksyun.com/documents/45809?type=3",
+          "secondary_sources": [
+            "https://docs.ksyun.com/documents/45801?type=3",
+            "https://docs.ksyun.com/documents/45803?type=3",
+            "https://docs.ksyun.com/documents/44866",
+            "https://docs.ksyun.com/documents/45804",
+            "https://starflow.console.ksyun.com/"
           ]
         }
       ]
